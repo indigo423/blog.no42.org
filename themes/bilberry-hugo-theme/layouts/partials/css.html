@@ -1,4 +1,4 @@
-{{ $options := dict "targetPath" "theme.css" "enableSourceMap" true "precision" 6 }}
+{{ $options := dict "targetPath" "theme.css" "enableSourceMap" true "precision" 6 "silenceDeprecations" (slice "color-functions") }}
 {{ $css := resources.Get "sass/theme.scss" | resources.ExecuteAsTemplate "theme.scss" . | toCSS $options }}
 
 {{ if or (hugo.IsServer) (eq hugo.Environment "development") }}
