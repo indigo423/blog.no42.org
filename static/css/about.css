@@ -503,7 +503,7 @@ article .content .abt-tl a, article .content .abt-desc a,
 .abt-ev:last-child, .abt-ev.abt-last { padding-bottom: 0; }
 .abt-ev[hidden] { display: none; }
 .abt-ev > * { grid-row: 1; }
-.abt-ev > .abt-axis, .abt-ev > .abt-body { grid-row: 1 / span 2; }
+.abt-ev > .abt-axis { grid-row: 1 / span 2; }
 
 /* The line segment and the dot live in the same box, so they share one centre. */
 .abt-axis {
@@ -547,6 +547,27 @@ article .content .abt-tl a, article .content .abt-desc a,
 }
 
 .abt-now .abt-axis::after { background: var(--abt-pink); }
+
+/* The entry that is still running sits at the top as "Today". The spine below it is
+   dotted, up to the most recent dated entry. */
+.abt-now .abt-axis::before {
+    background: radial-gradient(circle, var(--abt-a, #7a2cc0) 2px, transparent 2.5px) center top / 4px 10px repeat-y;
+}
+
+/* Its card is filled, to set the current role apart from the past. */
+/* The selector is this long to outrank the category edge on the card. */
+.abt-tl .abt-ev.abt-now[class*="abt-k-"] .abt-body, .abt-ev.abt-now .abt-body {
+    border: 0;
+    background: var(--abt-grad);
+    box-shadow: 0 8px 22px rgba(79, 43, 196, 0.22);
+}
+
+.abt-now .abt-body b, .abt-now .abt-body .abt-kind, .abt-now .abt-body .abt-detail {
+    color: #fff;
+}
+
+.abt-now .abt-body .abt-kind { opacity: 0.85; }
+.abt-now .abt-body .abt-detail { opacity: 0.92; }
 
 .abt-yr {
     grid-column: 1;
@@ -659,19 +680,19 @@ article .content .abt-tl a, article .content .abt-desc a,
 
 .abt-f[aria-pressed="true"]::before { background: #fff; }
 
-/* Optional second box. It sits under the year, on the other side of the spine. */
+/* Optional second box. It sits directly under the entry's card, on the same side of the spine. */
 .abt-aside {
-    grid-column: 1;
+    grid-column: 3;
     grid-row: 2;
-    margin-top: 10px;
+    margin-top: 8px;
     padding: 12px 16px 13px;
     border-radius: 10px;
     background: var(--abt-tint);
-    text-align: right;
     transition: opacity 0.5s calc(var(--abt-d) + 200ms), transform 0.5s calc(var(--abt-d) + 200ms);
 }
 
-.abt-ev.abt-l .abt-aside { grid-column: 3; text-align: left; }
+/* Its text stays left-aligned on both sides, because it usually holds a list. */
+.abt-ev.abt-l .abt-aside { grid-column: 1; }
 
 .abt-aside b {
     display: block;

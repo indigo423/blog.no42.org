@@ -5,7 +5,7 @@
 {{- /* One timeline entry. year and title are required. range is the small line under the year.
      cat is work, publication, talk, education or volunteering. It sets the colour and the label of the entry.
      tag adds a chip. url adds a link symbol behind the title. current="true" marks the entry that is still running. The inner text is the detail: one line, or a Markdown list.
-     A line with only --- starts a second box. It sits on the year's side of the spine and takes its title from the aside parameter. */ -}}
+     A line with only --- starts a second box. It sits under the entry's card and takes its title from the aside parameter. */ -}}
 {{- $parts := split (trim .Inner " \n") "\n---\n" -}}
 {{- $labels := dict "work" "Work" "publication" "Publication" "talk" "Talk" "education" "Education" "volunteering" "Volunteering" -}}
 <div class="abt-ev {{ if modBool .Ordinal 2 }}abt-l{{ else }}abt-r{{ end }}{{ if eq (.Get "current") "true" }} abt-now{{ end }}{{ with .Get "cat" }} abt-k-{{ . }}{{ end }}"><div class="abt-yr">{{ .Get "year" }}{{ with .Get "range" }}<small>{{ . }}</small>{{ end }}</div><div class="abt-axis"></div><div class="abt-body">{{ with .Get "cat" }}<span class="abt-kind">{{ index $labels . | default . }}</span>{{ end }}<b>{{ .Get "title" | markdownify }}{{ with .Get "url" }} <a class="abt-ext" href="{{ . }}" aria-label="Website of {{ $.Get "title" }}"><i class="fas fa-external-link-alt" aria-hidden="true"></i></a>{{ end }}</b>{{ with trim (index $parts 0) " \n" }}<div class="abt-detail">{{ . | markdownify }}</div>{{ end }}{{ with .Get "tag" }}<span class="abt-chip">{{ . }}</span>{{ end }}</div>
