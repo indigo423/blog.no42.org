@@ -6,7 +6,7 @@
 /* Project cards, career chart and timelines for the about page.
    The markup comes from the shortcodes in layouts/shortcodes. js/about.js adds the motion. */
 
-.abt-grid, .abt-career, .abt-tl, .abt-legend {
+.abt-grid, .abt-group, .abt-career, .abt-tl, .abt-legend {
     --abt-navy: #1d1f38;
     --abt-purple: #7a2cc0;
     --abt-pink: #e597b5;
@@ -20,7 +20,7 @@
     --abt-grad: linear-gradient(135deg, #4f2bc4, #9b36b8 55%, #e597b5);
 }
 
-.dark-mode .abt-grid, .dark-mode .abt-career, .dark-mode .abt-tl, .dark-mode .abt-legend {
+.dark-mode .abt-grid, .dark-mode .abt-group, .dark-mode .abt-career, .dark-mode .abt-tl, .dark-mode .abt-legend {
     --abt-navy: #f1effa;
     --abt-purple: #c79cf0;
     --abt-ink: #dddbe9;
@@ -33,13 +33,14 @@
 }
 
 .abt-grid, .abt-grid *, .abt-grid *::before, .abt-grid *::after,
+.abt-group, .abt-group *, .abt-group *::before, .abt-group *::after,
 .abt-career, .abt-career *, .abt-career *::before, .abt-career *::after,
 .abt-tl, .abt-tl *, .abt-tl *::before, .abt-tl *::after {
     box-sizing: border-box;
 }
 
 /* Section headings, only on a page that uses these components. */
-.content:has(.abt-tl, .abt-grid) h3 {
+.content:has(.abt-tl, .abt-grid, .abt-group) h3 {
     display: flex;
     align-items: center;
     gap: 12px;
@@ -52,7 +53,7 @@
     color: #7a2cc0;
 }
 
-.content:has(.abt-tl, .abt-grid) h3::after {
+.content:has(.abt-tl, .abt-grid, .abt-group) h3::after {
     content: "";
     flex: 1;
     height: 2px;
@@ -61,7 +62,7 @@
     opacity: 0.35;
 }
 
-.dark-mode .content:has(.abt-tl, .abt-grid) h3 {
+.dark-mode .content:has(.abt-tl, .abt-grid, .abt-group) h3 {
     color: #c79cf0;
 }
 
@@ -74,10 +75,100 @@ article .content .abt-tl a, article .content .abt-desc a,
 
 /* ---- Project cards ---- */
 
-.content h4.abt-grp {
-    margin: 1.5em 0 0.6em;
+/* A project group is collapsed at first. Its summary row adds up the group:
+   name, number of projects and their names. A click opens the cards. */
+.abt-group {
+    margin: 0 0 10px;
+}
+
+.abt-group > summary {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    overflow: hidden;
+    padding: 12px 44px 13px 20px;
+    border-radius: 10px;
+    background: var(--abt-wash);
+    list-style: none;
+    cursor: pointer;
+    transition: box-shadow 0.18s;
+}
+
+.abt-group > summary::-webkit-details-marker { display: none; }
+
+.abt-group > summary::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 5px;
+    background: var(--abt-bar);
+}
+
+/* Chevron: points down when closed, up when open. */
+.abt-group > summary::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    width: 9px;
+    height: 9px;
+    margin-top: -7px;
+    border-right: 2px solid var(--abt-mute);
+    border-bottom: 2px solid var(--abt-mute);
+    transform: rotate(45deg);
+    transition: transform 0.2s;
+}
+
+.abt-group[open] > summary::after {
+    margin-top: -2px;
+    transform: rotate(-135deg);
+}
+
+.abt-group > summary:hover, .abt-group > summary:focus-visible {
+    outline: none;
+    box-shadow: 0 6px 18px rgba(79, 43, 196, 0.16);
+}
+
+.abt-sum-top {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.abt-sum-top b {
     font-size: 1em;
+    line-height: 1.4;
+    color: var(--abt-navy);
+}
+
+.abt-sum-top i {
+    font-style: normal;
+    font-size: 0.65em;
     font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--abt-key);
+}
+
+.abt-sum-names {
+    overflow: hidden;
+    font-size: 0.85em;
+    line-height: 1.45;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    color: var(--abt-mute);
+}
+
+/* The names are on the cards once the group is open. */
+.abt-group[open] .abt-sum-names {
+    display: none;
+}
+
+.abt-group > .abt-grid {
+    margin: 10px 0 16px;
 }
 
 .abt-grid {
