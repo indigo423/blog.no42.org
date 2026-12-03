@@ -87,31 +87,34 @@ Individual contributor and advisor for strategic partners and stakeholders using
 * **Partner management:** managing the business relationship with Keybird IT GmbH, the partner company that employs our team in Germany
 * **Community:** moderating the [OpenNMS Discourse](https://opennms.discourse.group) community
 {{< /event >}}
-{{< event cat="talk" year="2024" title="Netflow mit OpenNMS" >}}openITCOCKPIT Monitoring Summit 2024. [Slides](https://speakerdeck.com/indigo/netflow-mit-opennms){{< /event >}}
+{{< event cat="talk" year="2024" title="Netflow mit OpenNMS" >}}openITCOCKPIT Monitoring Summit 2024, Fulda. [Slides](https://speakerdeck.com/indigo/netflow-mit-opennms){{< /event >}}
 {{< event cat="publication" year="2023" range="September" title="OpenNMS Horizon and Flows" tag="Article" >}}[ADMIN-Magazine Issue 77](https://www.admin-magazine.com/Archive/2023/77){{< /event >}}
 {{< event cat="publication" year="2023" range="May" title="Fischen im Fluss, Mehr Durchblick im Netzwerk mit OpenNMS Horizon und Flows" tag="Article" >}}[Linux Magazin](https://www.linux-magazin.de/magazine/2023/05/){{< /event >}}
 {{< event cat="volunteering" year="2023" title="Mentor, HHN Barcamp" >}}[Green IT & Nachhaltigkeit](https://www.hs-heilbronn.de/de/nicole.ondrusch/innovative-lehre/barcamp){{< /event >}}
 {{< event cat="volunteering" year="2023" title="Mentor, HHN Barcamp" >}}[KI](https://www.hs-heilbronn.de/de/nicole.ondrusch/innovative-lehre/barcamp) with [KI Salon](https://www.ki-salon.net/) at Heilbronn University of Applied Sciences{{< /event >}}
 {{< event cat="work" year="2022" range="to 2023" title="Product management at OpenNMS" >}}Subject-matter expert for network monitoring and performance management{{< /event >}}
+{{< event cat="talk" year="2018" title="Docker - Hello Ground!" >}}OpenNMS User Conference Europe 2018, Munich. [Slides](https://speakerdeck.com/indigo/docker-hello-ground){{< /event >}}
 {{< event cat="talk" year="2017" title="Another year with OpenNMS" >}}OSMC 2017, Nuremberg. [Slides](https://speakerdeck.com/indigo/osmc-2017-another-year-with-opennms){{< /event >}}
 {{< event cat="work" year="2015" range="to 2022" title="The OpenNMS Group" url="https://www.opennms.com" >}}Full-time contributor, advocating for open source network monitoring solutions{{< /event >}}
 {{< event cat="publication" year="2015" title="AEQUO: Enhancing the Energy Efficiency in Private Clouds Using Compute and Network Power Management Functions" tag="Paper" >}}[ResearchGate](https://www.researchgate.net/publication/280248032_AEQUO_Enhancing_the_Energy_Efficiency_in_Private_Clouds_Using_Compute_and_Network_Power_Management_Functions){{< /event >}}
 {{< event cat="publication" year="2015" title="Energieverbrauch von Live-Migrationen in OpenStack-basierten Private-Cloud-Umgebungen" tag="Paper" >}}[ResearchGate](https://www.researchgate.net/publication/331802641_Energieverbrauch_von_Live-Migrationen_in_OpenStack-basierten_Private-Cloud-Umgebungen){{< /event >}}
-{{< event cat="talk" year="2015" title="OpenNMS meets Grafana" >}}OpenNMS User Conference Europe 2015. [Slides](https://speakerdeck.com/indigo/opennms-meets-grafana){{< /event >}}
-{{< event cat="talk" year="2015" title="We don't need no documentation" >}}OpenNMS User Conference Europe 2015. [Slides](https://speakerdeck.com/indigo/we-dont-need-no-documentation){{< /event >}}
-{{< event cat="talk" year="2015" title="Introduction to OpenNMS" >}}2nd SIG-NOC meeting and DDoS Mitigation Workshop. [Slides](https://speakerdeck.com/indigo/introduction-to-opennms){{< /event >}}
+{{< event cat="talk" year="2015" title="OpenNMS meets Grafana" >}}OpenNMS User Conference Europe 2015, Fulda. [Slides](https://speakerdeck.com/indigo/opennms-meets-grafana){{< /event >}}
+{{< event cat="talk" year="2015" title="We don't need no documentation" >}}OpenNMS User Conference Europe 2015, Fulda. [Slides](https://speakerdeck.com/indigo/we-dont-need-no-documentation){{< /event >}}
+{{< event cat="talk" year="2015" title="Introduction to OpenNMS" >}}2nd SIG-NOC meeting and DDoS Mitigation Workshop, Vienna. [Slides](https://speakerdeck.com/indigo/introduction-to-opennms){{< /event >}}
 {{< event cat="talk" year="2015" title="Workflow for documentation in Open Source projects" >}}Chemnitzer Linux-Tage 2015. [Slides](https://speakerdeck.com/indigo/workflow-for-documentation-in-open-source-projects){{< /event >}}
 {{< event cat="publication" year="2014" range="March" title="OCS Integration mit OpenNMS" tag="Article" >}}[ADMIN-Magazin](https://www.admin-magazin.de/Das-Heft/2014/03/OCS-Informationen-in-die-Ueberwachung-mit-OpenNMS-integrieren/(language)/ger-DE){{< /event >}}
 {{< event cat="talk" year="2014" title="VMware and OpenNMS in Real World" >}}OpenNMS User Conference Europe 2014, Southampton. [Slides](https://speakerdeck.com/indigo/vmware-and-opennms-in-real-world){{< /event >}}
 {{< event cat="publication" year="2013" range="May" title="X-rayed: VMware monitoring with OpenNMS" tag="Article" >}}[Linux Magazine](https://www.linux-magazine.com/Issues/2013/150/VMware-Monitoring){{< /event >}}
 {{< event cat="publication" year="2013" range="February" title="Durchleuchtet: VMware-Monitoring mit OpenNMS" tag="Article" >}}[ADMIN-Magazin](https://www.admin-magazin.de/Das-Heft/2013/02){{< /event >}}
 {{< event cat="talk" year="2013" title="Make the net work" >}}GUUG Frühjahrsfachgespräch 2013, Frankfurt. [Slides](https://speakerdeck.com/indigo/make-the-net-work){{< /event >}}
+{{< event cat="talk" year="2013" title="Run Your Own Fucking Infrastructure" >}}Talk for students, University of Applied Sciences Fulda. [Slides](https://speakerdeck.com/indigo/run-your-own-fucking-infrastructure){{< /event >}}
 {{< event cat="volunteering" year="2013" title="Mentor, Google Summer of Code" >}}[GSoC 2013](https://www.google-melange.com/archive/gsoc/2013/orgs/opennms/projects/jwhite.html): Distribute an instance of OpenNMS across different physical machines to improve availability and scalability{{< /event >}}
 {{< event cat="publication" year="2012" range="July" title="Monitoring VMware-based Virtual Infrastructures with OpenNMS" tag="Paper" >}}[8th CSECS Boston University](https://wiki.opennms.org/documentation/CSECS2012-Pape-Trommer.pdf){{< /event >}}
 {{< event cat="talk" year="2012" title="OpenNMS and JasperReport integration" >}}OpenNMS User Conference Europe 2012, Fulda. [Slides](https://speakerdeck.com/indigo/opennms-and-jasperreport-integration){{< /event >}}
 {{< event cat="talk" year="2012" title="Monitoring Virtualization Infrastructure with OpenNMS" >}}CSECS 2012, Boston University. [Slides](https://speakerdeck.com/indigo/monitoring-virtualization-infrastructure-with-opennms){{< /event >}}
 {{< event cat="talk" year="2012" title="Monitoring Virtualization Infrastructure with OpenNMS" >}}OpenNMS User Conference Americas 2012, Minneapolis. [Slides](https://speakerdeck.com/indigo/monitoring-virtualization-infrastructure-with-opennms-1){{< /event >}}
 {{< event cat="talk" year="2012" title="Who Pulls the Strings?" >}}FOSDEM 2012, configuration management devroom. [Slides](https://speakerdeck.com/indigo/who-pulls-the-strings){{< /event >}}
+{{< event cat="talk" year="2012" title="JasperReporting" >}}Web developer meeting, Fulda. [Slides](https://speakerdeck.com/indigo/jasperreporting){{< /event >}}
 {{< event cat="volunteering" year="2012" title="Mentor, Google Summer of Code" >}}[GSoC 2012](https://www.google-melange.com/archive/gsoc/2012/orgs/opennms/projects/fooker.html): Integration of Flume and ElasticSearch to analyze big log data{{< /event >}}
 {{< event cat="work" year="2011" range="to 2015" title="Hochschule Fulda" url="https://www.hs-fulda.de" >}}Research assistant in the Computer Science Department{{< /event >}}
 {{< event cat="talk" year="2011" title="OpenNMS Provisioning" >}}OSMC 2011, Nuremberg. [Slides](https://speakerdeck.com/indigo/opennms-provisioning){{< /event >}}
@@ -119,8 +122,9 @@ Individual contributor and advisor for strategic partners and stakeholders using
 {{< event cat="work" year="2010" range="to 2015" title="Freelance" >}}Advocate for the open source network monitoring platform OpenNMS{{< /event >}}
 {{< event cat="publication" year="2010" range="June" title="OpenNMS – Netzwerkmanagement mit freier Software" tag="Book" >}}[dpunkt Verlag](https://dpunkt.de/produkt/opennms/){{< /event >}}
 {{< event cat="talk" year="2010" title="OpenNMS Kickstart" >}}OSMC 2010, Nuremberg. [Slides](https://speakerdeck.com/indigo/opennms-kickstart){{< /event >}}
-{{< event cat="talk" year="2010" title="OpenNMS meets JasperReports" >}}OpenNMS User Conference 2010. [Slides](https://speakerdeck.com/indigo/opennms-meets-jasperreports){{< /event >}}
+{{< event cat="talk" year="2010" title="OpenNMS meets JasperReports" >}}OpenNMS User Conference 2010, Frankfurt. [Slides](https://speakerdeck.com/indigo/opennms-meets-jasperreports){{< /event >}}
 {{< event cat="talk" year="2010" title="OpenNMS WTF?" >}}Night of Projects 2010, University of Applied Sciences Fulda. [Slides](https://speakerdeck.com/indigo/opennms-wtf){{< /event >}}
+{{< event cat="talk" year="2010" title="From 1 to 1000 Nodes" >}}SwiNOG 21, Bern. [Slides](https://speakerdeck.com/indigo/from-1-to-1000-nodes){{< /event >}}
 {{< event cat="volunteering" year="2010" title="Elected as an OpenNMS OGP" >}}Commit access to the source tree and a seat at the OpenNMS DevJam{{< /event >}}
 {{< event cat="volunteering" year="2010" title="Co-founder, OpenNMS Foundation Europe e.V." >}}{{< /event >}}
 {{< event cat="volunteering" year="2010" title="Co-founder, Magrathea Laboratories e.V." >}}Hacker space [Magrathea Laboratories](https://maglab.space){{< /event >}}
