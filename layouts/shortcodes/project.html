@@ -1,0 +1,6 @@
+{{- /*
+  Copyright 2026 Ronny Trommer <ronny@no42.org>
+  SPDX-License-Identifier: CC-BY-NC-SA-4.0
+*/ -}}
+{{- /* One project card inside project-group. The inner text is the description. */ -}}
+<a class="abt-pc" href="{{ .Get "url" }}"><span class="abt-top"><b>{{ .Get "name" }}</b>{{ with .Get "tech" }}<i>{{ . }}</i>{{ end }}</span><span class="abt-desc">{{ trim .Inner " \n" }}</span></a>

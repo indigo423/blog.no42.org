@@ -1,0 +1,6 @@
+{{- /*
+  Copyright 2026 Ronny Trommer <ronny@no42.org>
+  SPDX-License-Identifier: CC-BY-NC-SA-4.0
+*/ -}}
+{{- /* One category row in the career chart. Put career-role shortcodes inside. */ -}}
+<div class="abt-lane" style="{{ printf "--abt-c:%s" (.Get "color") | safeCSS }}"><div class="abt-lab">{{ .Get "name" }}</div><div class="abt-row">{{ .Inner }}</div></div>

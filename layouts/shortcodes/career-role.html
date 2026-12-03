@@ -1,0 +1,16 @@
+{{- /*
+  Copyright 2026 Ronny Trommer <ronny@no42.org>
+  SPDX-License-Identifier: CC-BY-NC-SA-4.0
+*/ -}}
+{{- /* One bar in a career lane. from is a year. to is a year or "today". The inner text is the detail line. */ -}}
+{{- $start := int (.Parent.Parent.Get "start") -}}
+{{- $end := now.Year -}}
+{{- $from := int (.Get "from") -}}
+{{- $cur := eq (.Get "to") "today" -}}
+{{- $to := $end -}}
+{{- if not $cur }}{{ $to = int (.Get "to") }}{{ end -}}
+{{- $span := float (sub $end $start) -}}
+{{- $years := printf "%d to %d" $from $to -}}
+{{- if $cur }}{{ $years = printf "%d to today" $from }}{{ end -}}
+{{- $lane := .Parent.Get "name" -}}
+<button type="button" class="abt-bar{{ if $cur }} abt-cur{{ end }}" style="{{ printf "left:%.3f%%;width:%.3f%%" (mul (div (sub $from $start) $span) 100) (mul (div (sub $to $from) $span) 100) | safeCSS }}" data-lane="{{ $lane }}" data-name="{{ .Get "name" }}" data-years="{{ $years }}" data-detail="{{ trim .Inner " \n" }}" aria-label="{{ $lane }}: {{ .Get "name" }}, {{ $years }}"></button>

@@ -1,0 +1,6 @@
+{{- /*
+  Copyright 2026 Ronny Trommer <ronny@no42.org>
+  SPDX-License-Identifier: CC-BY-NC-SA-4.0
+*/ -}}
+{{- /* One info card inside cards. meta is the small label on the right. tags is a comma-separated list. The inner text is the description. It may hold a Markdown list. */ -}}
+<div class="abt-pc abt-card"><span class="abt-top"><b>{{ .Get "title" }}</b>{{ with .Get "meta" }}<i>{{ . }}</i>{{ end }}</span><div class="abt-desc">{{ trim .Inner " \n" | markdownify }}</div>{{ with .Get "tags" }}<span class="abt-tags">{{ range split . "," }}<span class="abt-tag">{{ trim . " " }}</span>{{ end }}</span>{{ end }}</div>

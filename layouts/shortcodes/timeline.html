@@ -1,0 +1,20 @@
+{{- /*
+  Copyright 2026 Ronny Trommer <ronny@no42.org>
+  SPDX-License-Identifier: CC-BY-NC-SA-4.0
+*/ -}}
+{{- /* A vertical timeline. Put event shortcodes inside, newest first.
+     legend="true" adds a key for the entry categories above it. js/about.js turns the key into a filter.
+     The key stays hidden without JavaScript, because it would not do anything. */ -}}
+{{- if eq (.Get "legend") "true" -}}
+<div class="abt-legend" hidden role="group" aria-label="Filter the timeline">
+<button type="button" class="abt-f" data-cat="" aria-pressed="true">All</button>
+<button type="button" class="abt-f abt-k-work" data-cat="work" aria-pressed="false">Work</button>
+<button type="button" class="abt-f abt-k-publication" data-cat="publication" aria-pressed="false">Publications</button>
+<button type="button" class="abt-f abt-k-talk" data-cat="talk" aria-pressed="false">Talks</button>
+<button type="button" class="abt-f abt-k-education" data-cat="education" aria-pressed="false">Education</button>
+<button type="button" class="abt-f abt-k-volunteering" data-cat="volunteering" aria-pressed="false">Volunteering</button>
+</div>
+{{- end }}
+<div class="abt-tl">
+{{ .Inner }}
+</div>

@@ -18,85 +18,128 @@ Today I'm an individual contributor and advisor to the OpenNMS project. What dri
 
 The rooms have grown over the years, from a lone Amiga, to two cabled computers, to a hall of 820, to entire networks. But the mission has never changed. It's about technology that brings people together, and there's still no greater thrill than watching the room come alive.
 
-### What I'm doing today
-
-* Individual contributor and advisor for strategic partners and stakeholders using and building the open source network monitoring platform OpenNMS Horizon/Meridian
-* Contact manager for our German development team and first point of contact for OpenNMS customers and partners in Europe
-* Collaborating with people across different cultures and time zones
-
 ### Open source projects
 
-* OpenNMS ecosystem
-  * [onmsctl](https://onmsctl.no42.org): kubectl-style command line client for OpenNMS Horizon
-  * [prometheus-remote-writer](https://labmonkeys-space.github.io/prometheus-remote-writer/): OpenNMS plugin that writes time series to Prometheus-compatible backends
-  * [ansible-opennms](https://github.com/opennms-forge/ansible-opennms): Ansible collection that deploys OpenNMS components in your infrastructure
-  * [netbox-opennms-plugin](https://github.com/no42-org/netbox-opennms-plugin): NetBox plugin that provisions nodes into OpenNMS Horizon
-  * [olab](https://github.com/opennms-forge/olab): Brings OpenNMS labs up on Proxmox VE, KVM or VMware vSphere from a small YAML spec
-  * [opennms-benchmark](https://github.com/opennms-forge/opennms-benchmark): Scripts and environments for performance testing with OpenNMS
-  * [opennms-install](https://github.com/opennms-forge/opennms-install): Quick install script for OpenNMS on common Linux systems
-  * [rrdlift](https://github.com/no42-org/rrdlift): Migrates OpenNMS RRDtool and JRobin history into Prometheus-compatible backends
-  * [stencils](https://github.com/opennms-forge/stencils): Isometric stencils for network diagrams
-* Network monitoring
-  * [nl6](https://nl6.eu): Network load simulator for SNMP, NetFlow, IPFIX, sFlow, Syslog, gNMI, NETCONF and YANG-Push, built for load testing monitoring tools
-  * [Blittermib](https://blittermib.eu): Web-based SNMP MIB browser
-  * [snmptrap-rs](https://github.com/no42-org/snmptrap-rs): Rust port of the Net-SNMP snmptrap tool with optional source IP spoofing
-  * [snmptune](https://github.com/no42-org/snmptune): Finds the SNMP max-repetitions, max-vars-per-pdu and timeout an agent can sustain
-* Data and analysis
-  * [Blitsbom](https://blitsbom.eu): SBOM analytics that runs without cloud or tracking
-  * [dn42-mmdb](https://github.com/no42-org/dn42-mmdb): Builds a GeoLite2-ASN-compatible MaxMind database from the dn42 registry
-* Just for fun
-  * [CoolModFiles](https://mods.amiga.fans): Web player for MOD music files
-  * [lcars-47](https://lcars-47.no42.org/): Accessible LCARS web component library and design token system
-  * [amiga-disk-vault](https://github.com/no42-org/amiga-disk-vault): Self-hosted manager for Amiga ADF disk images
+{{< project-group name="OpenNMS ecosystem" color="violet" >}}
+{{< project name="onmsctl" url="https://onmsctl.no42.org" tech="Rust" >}}kubectl-style command line client for OpenNMS Horizon{{< /project >}}
+{{< project name="prometheus-remote-writer" url="https://labmonkeys-space.github.io/prometheus-remote-writer/" tech="Java" >}}OpenNMS plugin that writes time series to Prometheus-compatible backends{{< /project >}}
+{{< project name="ansible-opennms" url="https://github.com/opennms-forge/ansible-opennms" tech="Ansible" >}}Ansible collection that deploys OpenNMS components in your infrastructure{{< /project >}}
+{{< project name="netbox-opennms-plugin" url="https://github.com/no42-org/netbox-opennms-plugin" tech="Python" >}}NetBox plugin that provisions nodes into OpenNMS Horizon{{< /project >}}
+{{< project name="olab" url="https://github.com/opennms-forge/olab" tech="Python" >}}Brings OpenNMS labs up on Proxmox VE, KVM or VMware vSphere from a small YAML spec{{< /project >}}
+{{< project name="opennms-benchmark" url="https://github.com/opennms-forge/opennms-benchmark" tech="Python" >}}Scripts and environments for performance testing with OpenNMS{{< /project >}}
+{{< project name="opennms-install" url="https://github.com/opennms-forge/opennms-install" tech="Shell" >}}Quick install script for OpenNMS on common Linux systems{{< /project >}}
+{{< project name="rrdlift" url="https://github.com/no42-org/rrdlift" tech="Java" >}}Migrates OpenNMS RRDtool and JRobin history into Prometheus-compatible backends{{< /project >}}
+{{< project name="stencils" url="https://github.com/opennms-forge/stencils" tech="Diagrams" >}}Isometric stencils for network diagrams{{< /project >}}
+{{< /project-group >}}
 
-### Research and Eduction
+{{< project-group name="Network monitoring" color="blue" >}}
+{{< project name="nl6" url="https://nl6.eu" tech="Go" >}}Network load simulator for SNMP, NetFlow, IPFIX, sFlow, Syslog, gNMI, NETCONF and YANG-Push, built for load testing monitoring tools{{< /project >}}
+{{< project name="Blittermib" url="https://blittermib.eu" tech="Go" >}}Web-based SNMP MIB browser{{< /project >}}
+{{< project name="snmptrap-rs" url="https://github.com/no42-org/snmptrap-rs" tech="Rust" >}}Rust port of the Net-SNMP snmptrap tool with optional source IP spoofing{{< /project >}}
+{{< project name="snmptune" url="https://github.com/no42-org/snmptune" tech="Go" >}}Finds the SNMP max-repetitions, max-vars-per-pdu and timeout an agent can sustain{{< /project >}}
+{{< /project-group >}}
 
-* Research assistant in the Computer Science department at University of Applied Sciences Fulda
-  * [AEQUO: Enhancing the Energy Efficiency in Private Clouds Using Compute and Network Power Management Functions](https://www.researchgate.net/publication/280248032_AEQUO_Enhancing_the_Energy_Efficiency_in_Private_Clouds_Using_Compute_and_Network_Power_Management_Functions?_sg%5B0%5D=9WWfP8nUIzl3C-JD1dV_yybVEOQSV3HBs1L6qLFYNmmbocUtKap0Qxck619fvlWheM38-4cAP86l846s7Gbl-vTUNLWRDIe90tvQSEoU.XRgeXCyeSZQ81zNNyPLgbQjJywC0Tu1YXWNmxHWKW8tJ1a_meDW5zeCtHxZvFOp5_Ij3Nct_4QT9ExbnEhZz9g)
-  * [Energieverbrauch von Live-Migrationen in OpenStack-basierten Private-Cloud-Umgebungen](https://www.researchgate.net/publication/331802641_Energieverbrauch_von_Live-Migrationen_in_OpenStack-basierten_Private-Cloud-Umgebungen?_sg%5B0%5D=9WWfP8nUIzl3C-JD1dV_yybVEOQSV3HBs1L6qLFYNmmbocUtKap0Qxck619fvlWheM38-4cAP86l846s7Gbl-vTUNLWRDIe90tvQSEoU.XRgeXCyeSZQ81zNNyPLgbQjJywC0Tu1YXWNmxHWKW8tJ1a_meDW5zeCtHxZvFOp5_Ij3Nct_4QT9ExbnEhZz9g)
-  * [Monitoring VMware-based Virtual Infrastructures with OpenNMS](https://www.researchgate.net/publication/256481955_Monitoring_VMware-based_Virtual_Infrastructures_with_OpenNMS?_sg%5B0%5D=9WWfP8nUIzl3C-JD1dV_yybVEOQSV3HBs1L6qLFYNmmbocUtKap0Qxck619fvlWheM38-4cAP86l846s7Gbl-vTUNLWRDIe90tvQSEoU.XRgeXCyeSZQ81zNNyPLgbQjJywC0Tu1YXWNmxHWKW8tJ1a_meDW5zeCtHxZvFOp5_Ij3Nct_4QT9ExbnEhZz9g)
-* Lecturer Computer Science department at University of Applied Sciences Fulda
-  * Distributed systems
-  * Network communication
-  * Network and system monitoring and introduction to configuration management
-  * Cisco Academy program Cisco IP telephony and CCNA and volunteered in lab documentation for the CCNP course program
-* Wrote Diplom degree dissertation about outsourcing of network monitoring functions
+{{< project-group name="Data and analysis" color="green" >}}
+{{< project name="Blitsbom" url="https://blitsbom.eu" tech="TypeScript" >}}SBOM analytics that runs without cloud or tracking{{< /project >}}
+{{< project name="dn42-mmdb" url="https://github.com/no42-org/dn42-mmdb" tech="Python" >}}Builds a GeoLite2-ASN-compatible MaxMind database from the dn42 registry{{< /project >}}
+{{< /project-group >}}
 
-### Volunteering
-
-* Speaker about open culture and open source technology at various events like OSMC, OUCE, FOSDEM, Linux Tag
-* Mentor [HHN Barcamp 2023 - Green IT & Nachhaltigkeit](https://www.hs-heilbronn.de/de/nicole.ondrusch/innovative-lehre/barcamp)
-* Mentor [HHN Barcamp 2023 - KI](https://www.hs-heilbronn.de/de/nicole.ondrusch/innovative-lehre/barcamp) with [KI Salon](https://www.ki-salon.net/) at Heilbronn University of Applied Sciences
-* Mentor [GSoC 2013](https://www.google-melange.com/archive/gsoc/2013/orgs/opennms/projects/jwhite.html): Distribute an instance of OpenNMS across different physical machines to improve availability and scalability
-* Mentor [GSoC 2012](https://www.google-melange.com/archive/gsoc/2012/orgs/opennms/projects/fooker.html): Integration of Flume and ElasticSearch to analyze big log data
-* 2010: Co-founder OpenNMS Foundation Europe e.V.
-* 2010: Co-founder Hacker space [Magrathea Laboratories e.V.](https://maglab.space)
-* Event coordinator and speaker at annually OpenNMS User Conference Europe (OUCE) from 2009 - 2018
-* 2000: Co-founder MCL2k organizing LAN-Parties up to 828 people
+{{< project-group name="Just for fun" color="rainbow" >}}
+{{< project name="CoolModFiles" url="https://mods.amiga.fans" tech="Amiga" >}}Web player for MOD music files{{< /project >}}
+{{< project name="lcars-47" url="https://lcars-47.no42.org/" tech="Star Trek" >}}Accessible LCARS web component library and design token system{{< /project >}}
+{{< project name="amiga-disk-vault" url="https://github.com/no42-org/amiga-disk-vault" tech="Amiga" >}}Self-hosted manager for Amiga ADF disk images{{< /project >}}
+{{< /project-group >}}
 
 ### Places I've worked
 
-* 2023 - today: Individual contributor and advisor supporting strategic partners and stakeholders
-* 2022 - 2023: Joined the product management team at OpenNMS as a subject-matter expert for network monitoring and performance management
-* 2015 - 2022: Full-time contributor at The OpenNMS Group, advocating for open source network monitoring solutions
-* 2011 - 2015: Research assistant in the Computer Science Department at Hochschule Fulda
-* 2010 - 2015: Freelance advocate for the open source network monitoring platform OpenNMS
-* 2007 - 2010: Worked at NETHINKS GmbH building network monitoring solutions and services with OpenNMS and other open source monitoring tools
-* 1998 - 2004: Worked at Drimalski & Partner GmbH designing and implementing IT network infrastructure, network security, and Microsoft Active Directory environments
+{{< career start="1998" >}}
+{{< career-lane name="Apprenticeship" color="#e597b5" >}}
+{{< career-role name="IT system engineer" from="1998" to="2000" >}}Apprenticeship at Drimalski & Partner GmbH{{< /career-role >}}
+{{< /career-lane >}}
+{{< career-lane name="Education" color="#cf63a6" >}}
+{{< career-role name="Diplom-Inform. (HS)" from="2001" to="2006" >}}Telecommunication and Network Engineering, University of Applied Sciences Fulda{{< /career-role >}}
+{{< /career-lane >}}
+{{< career-lane name="Employment" color="#4f2bc4" >}}
+{{< career-role name="Drimalski & Partner GmbH" from="2000" to="2004" >}}IT network infrastructure, network security and Active Directory{{< /career-role >}}
+{{< career-role name="NETHINKS GmbH" from="2007" to="2010" >}}Network monitoring solutions and services with OpenNMS{{< /career-role >}}
+{{< career-role name="Hochschule Fulda" from="2011" to="2015" >}}Research assistant in the Computer Science Department{{< /career-role >}}
+{{< career-role name="The OpenNMS Group" from="2015" to="2022" >}}Full-time contributor, advocating for open source network monitoring{{< /career-role >}}
+{{< career-role name="OpenNMS, product management" from="2022" to="2023" >}}Subject-matter expert for network monitoring and performance management{{< /career-role >}}
+{{< career-role name="Individual contributor and advisor" from="2023" to="today" >}}Supporting strategic partners and stakeholders{{< /career-role >}}
+{{< /career-lane >}}
+{{< career-lane name="Freelancer" color="#9b36b8" >}}
+{{< career-role name="OpenNMS advocate" from="2010" to="2015" >}}Freelance work around the open source network monitoring platform OpenNMS{{< /career-role >}}
+{{< /career-lane >}}
+{{< /career >}}
 
-### Education
+### Timeline
 
-* 2001 - 2006, Diplom-Inform. (HS), University of Applied Sciences in Fulda, Telecommunication / Network Engineering
-* 2000 - 2001, Worked as an IT system engineer, did some industry certifications around network security, network design
-* 1998 - 2000, Apprenticeship IT system engineer
+{{< timeline legend="true" >}}
+{{< event cat="talk" year="2024" title="Netflow mit OpenNMS" >}}openITCOCKPIT Monitoring Summit 2024. [Slides](https://speakerdeck.com/indigo/netflow-mit-opennms){{< /event >}}
+{{< event cat="work" year="2023" range="to today" title="Individual contributor and advisor" current="true" aside="What I'm doing today" >}}
+Individual contributor and advisor for strategic partners and stakeholders using and building the open source network monitoring platform OpenNMS Horizon/Meridian
+---
+* **Product strategy:** shaping the OpenNMS roadmap from the requirements of key customers
+* **Engineering:** contributing to and evolving the OpenNMS platform
+* **Developer tooling:** building tools that help engineers solve monitoring problems
+* **Partner management:** managing the business relationship with Keybird IT GmbH, the partner company that employs our team in Germany
+* **Community:** moderating the [OpenNMS Discourse](https://opennms.discourse.group) community
+{{< /event >}}
+{{< event cat="publication" year="2023" range="September" title="OpenNMS Horizon and Flows" tag="Article" >}}[ADMIN-Magazine Issue 77](https://www.admin-magazine.com/Archive/2023/77){{< /event >}}
+{{< event cat="publication" year="2023" range="May" title="Fischen im Fluss, Mehr Durchblick im Netzwerk mit OpenNMS Horizon und Flows" tag="Article" >}}[Linux Magazin](https://www.linux-magazin.de/magazine/2023/05/){{< /event >}}
+{{< event cat="volunteering" year="2023" title="Mentor, HHN Barcamp" >}}[Green IT & Nachhaltigkeit](https://www.hs-heilbronn.de/de/nicole.ondrusch/innovative-lehre/barcamp){{< /event >}}
+{{< event cat="volunteering" year="2023" title="Mentor, HHN Barcamp" >}}[KI](https://www.hs-heilbronn.de/de/nicole.ondrusch/innovative-lehre/barcamp) with [KI Salon](https://www.ki-salon.net/) at Heilbronn University of Applied Sciences{{< /event >}}
+{{< event cat="work" year="2022" range="to 2023" title="Product management at OpenNMS" >}}Subject-matter expert for network monitoring and performance management{{< /event >}}
+{{< event cat="talk" year="2017" title="Another year with OpenNMS" >}}OSMC 2017, Nuremberg. [Slides](https://speakerdeck.com/indigo/osmc-2017-another-year-with-opennms){{< /event >}}
+{{< event cat="work" year="2015" range="to 2022" title="The OpenNMS Group" url="https://www.opennms.com" >}}Full-time contributor, advocating for open source network monitoring solutions{{< /event >}}
+{{< event cat="publication" year="2015" title="AEQUO: Enhancing the Energy Efficiency in Private Clouds Using Compute and Network Power Management Functions" tag="Paper" >}}[ResearchGate](https://www.researchgate.net/publication/280248032_AEQUO_Enhancing_the_Energy_Efficiency_in_Private_Clouds_Using_Compute_and_Network_Power_Management_Functions){{< /event >}}
+{{< event cat="publication" year="2015" title="Energieverbrauch von Live-Migrationen in OpenStack-basierten Private-Cloud-Umgebungen" tag="Paper" >}}[ResearchGate](https://www.researchgate.net/publication/331802641_Energieverbrauch_von_Live-Migrationen_in_OpenStack-basierten_Private-Cloud-Umgebungen){{< /event >}}
+{{< event cat="talk" year="2015" title="OpenNMS meets Grafana" >}}OpenNMS User Conference Europe 2015. [Slides](https://speakerdeck.com/indigo/opennms-meets-grafana){{< /event >}}
+{{< event cat="talk" year="2015" title="We don't need no documentation" >}}OpenNMS User Conference Europe 2015. [Slides](https://speakerdeck.com/indigo/we-dont-need-no-documentation){{< /event >}}
+{{< event cat="talk" year="2015" title="Introduction to OpenNMS" >}}2nd SIG-NOC meeting and DDoS Mitigation Workshop. [Slides](https://speakerdeck.com/indigo/introduction-to-opennms){{< /event >}}
+{{< event cat="talk" year="2015" title="Workflow for documentation in Open Source projects" >}}Chemnitzer Linux-Tage 2015. [Slides](https://speakerdeck.com/indigo/workflow-for-documentation-in-open-source-projects){{< /event >}}
+{{< event cat="publication" year="2014" range="March" title="OCS Integration mit OpenNMS" tag="Article" >}}[ADMIN-Magazin](https://www.admin-magazin.de/Das-Heft/2014/03/OCS-Informationen-in-die-Ueberwachung-mit-OpenNMS-integrieren/(language)/ger-DE){{< /event >}}
+{{< event cat="talk" year="2014" title="VMware and OpenNMS in Real World" >}}OpenNMS User Conference Europe 2014, Southampton. [Slides](https://speakerdeck.com/indigo/vmware-and-opennms-in-real-world){{< /event >}}
+{{< event cat="publication" year="2013" range="May" title="X-rayed: VMware monitoring with OpenNMS" tag="Article" >}}[Linux Magazine](https://www.linux-magazine.com/Issues/2013/150/VMware-Monitoring){{< /event >}}
+{{< event cat="publication" year="2013" range="February" title="Durchleuchtet: VMware-Monitoring mit OpenNMS" tag="Article" >}}[ADMIN-Magazin](https://www.admin-magazin.de/Das-Heft/2013/02){{< /event >}}
+{{< event cat="talk" year="2013" title="Make the net work" >}}GUUG Frühjahrsfachgespräch 2013, Frankfurt. [Slides](https://speakerdeck.com/indigo/make-the-net-work){{< /event >}}
+{{< event cat="volunteering" year="2013" title="Mentor, Google Summer of Code" >}}[GSoC 2013](https://www.google-melange.com/archive/gsoc/2013/orgs/opennms/projects/jwhite.html): Distribute an instance of OpenNMS across different physical machines to improve availability and scalability{{< /event >}}
+{{< event cat="publication" year="2012" range="July" title="Monitoring VMware-based Virtual Infrastructures with OpenNMS" tag="Paper" >}}[8th CSECS Boston University](https://wiki.opennms.org/documentation/CSECS2012-Pape-Trommer.pdf){{< /event >}}
+{{< event cat="talk" year="2012" title="OpenNMS and JasperReport integration" >}}OpenNMS User Conference Europe 2012, Fulda. [Slides](https://speakerdeck.com/indigo/opennms-and-jasperreport-integration){{< /event >}}
+{{< event cat="talk" year="2012" title="Monitoring Virtualization Infrastructure with OpenNMS" >}}CSECS 2012, Boston University. [Slides](https://speakerdeck.com/indigo/monitoring-virtualization-infrastructure-with-opennms){{< /event >}}
+{{< event cat="talk" year="2012" title="Monitoring Virtualization Infrastructure with OpenNMS" >}}OpenNMS User Conference Americas 2012, Minneapolis. [Slides](https://speakerdeck.com/indigo/monitoring-virtualization-infrastructure-with-opennms-1){{< /event >}}
+{{< event cat="talk" year="2012" title="Who Pulls the Strings?" >}}FOSDEM 2012, configuration management devroom. [Slides](https://speakerdeck.com/indigo/who-pulls-the-strings){{< /event >}}
+{{< event cat="volunteering" year="2012" title="Mentor, Google Summer of Code" >}}[GSoC 2012](https://www.google-melange.com/archive/gsoc/2012/orgs/opennms/projects/fooker.html): Integration of Flume and ElasticSearch to analyze big log data{{< /event >}}
+{{< event cat="work" year="2011" range="to 2015" title="Hochschule Fulda" url="https://www.hs-fulda.de" >}}Research assistant in the Computer Science Department{{< /event >}}
+{{< event cat="talk" year="2011" title="OpenNMS Provisioning" >}}OSMC 2011, Nuremberg. [Slides](https://speakerdeck.com/indigo/opennms-provisioning){{< /event >}}
+{{< event cat="talk" year="2011" title="F*** yourself with GIT" >}}Night of Projects 2011, University of Applied Sciences Fulda. [Slides](https://speakerdeck.com/indigo/f-yourself-with-git){{< /event >}}
+{{< event cat="work" year="2010" range="to 2015" title="Freelance" >}}Advocate for the open source network monitoring platform OpenNMS{{< /event >}}
+{{< event cat="publication" year="2010" range="June" title="OpenNMS – Netzwerkmanagement mit freier Software" tag="Book" >}}[dpunkt Verlag](https://dpunkt.de/produkt/opennms/){{< /event >}}
+{{< event cat="talk" year="2010" title="OpenNMS Kickstart" >}}OSMC 2010, Nuremberg. [Slides](https://speakerdeck.com/indigo/opennms-kickstart){{< /event >}}
+{{< event cat="talk" year="2010" title="OpenNMS meets JasperReports" >}}OpenNMS User Conference 2010. [Slides](https://speakerdeck.com/indigo/opennms-meets-jasperreports){{< /event >}}
+{{< event cat="talk" year="2010" title="OpenNMS WTF?" >}}Night of Projects 2010, University of Applied Sciences Fulda. [Slides](https://speakerdeck.com/indigo/opennms-wtf){{< /event >}}
+{{< event cat="volunteering" year="2010" title="Co-founder, OpenNMS Foundation Europe e.V." >}}{{< /event >}}
+{{< event cat="volunteering" year="2010" title="Co-founder, Magrathea Laboratories e.V." >}}Hacker space [Magrathea Laboratories](https://maglab.space){{< /event >}}
+{{< event cat="publication" year="2009" range="May" title="Rundumkontrolle – Enterprise-Netzwerk-Management mit OpenNMS" tag="Article" >}}[iX](https://shop.heise.de/katalog/rundumkontrolle){{< /event >}}
+{{< event cat="talk" year="2009" title="OpenNMS Reporting Enhancement" >}}First OpenNMS User Conference, Frankfurt. [Slides](https://speakerdeck.com/indigo/opennms-reporting-enhancement){{< /event >}}
+{{< event cat="volunteering" year="2009" range="to 2018" title="OpenNMS User Conference Europe" >}}Event coordinator and speaker at the annual OUCE{{< /event >}}
+{{< event cat="work" year="2007" range="to 2010" title="NETHINKS GmbH" url="https://nethinks.com" >}}Building network monitoring solutions and services with OpenNMS and other open source monitoring tools{{< /event >}}
+{{< event cat="education" year="2001" range="to 2006" title="Diplom-Inform. (HS)" >}}University of Applied Sciences in Fulda, Telecommunication / Network Engineering. Dissertation about outsourcing of network monitoring functions.{{< /event >}}
+{{< event cat="education" year="2000" range="to 2001" title="IT system engineer" >}}Industry certifications around network security and network design{{< /event >}}
+{{< event cat="volunteering" year="2000" title="Co-founder, MCL2k" >}}Organizing LAN parties up to 828 people{{< /event >}}
+{{< event cat="work" year="1998" range="to 2004" title="Drimalski & Partner GmbH" url="https://www.drimalski.de" >}}Designing and implementing IT network infrastructure, network security, and Microsoft Active Directory environments{{< /event >}}
+{{< event cat="education" year="1998" range="to 2000" title="Apprenticeship" >}}IT system engineer{{< /event >}}
+{{< /timeline >}}
 
-### Publications
+### Research and teaching
 
-* 09 / 2023: OpenNMS Horizon and Flows [ADMIN-Magazine Issue 77](https://www.admin-magazine.com/Archive/2023/77)
-* 05 / 2023: Fischen im Fluss, Mehr Durchblick im Netzwerk mit OpenNMS Horizon und Flows im [Linux Magazin](https://www.linux-magazin.de/magazine/2023/05/)
-* 03 / 2014: OCS Integration mit OpenNMS im [ADMIN-Magazin](https://www.admin-magazin.de/Das-Heft/2014/03/OCS-Informationen-in-die-Ueberwachung-mit-OpenNMS-integrieren/(language)/ger-DE)
-* 05 / 2013: X-rayed: VMware monitoring with OpenNMS im [Linux Magazine](https://www.linux-magazine.com/Issues/2013/150/VMware-Monitoring)
-* 02 / 2013: Durchleuchtet: VMware-Monitoring mit OpenNMS im [ADMIN-Magazin](https://www.admin-magazin.de/Das-Heft/2013/02)
-* 07 / 2012: [Monitoring VMware-based Virtual Infrastructures with OpenNMS](https://wiki.opennms.org/documentation/CSECS2012-Pape-Trommer.pdf) 8th CSECS Boston University
-* 06 / 2010: OpenNMS – Netzwerkmanagement mit feier Software [dpunkt Verlag](https://dpunkt.de/produkt/opennms/)
-* 05 / 2009: Rundumkontrolle – Enterprise-Netzwerk-Management mit OpenNMS in [iX](https://shop.heise.de/katalog/rundumkontrolle)
+{{< cards >}}
+{{< card title="Research assistant" meta="2011 to 2015" tags="Energy efficiency, Private clouds, OpenStack, VMware monitoring" >}}
+Computer Science department at University of Applied Sciences Fulda.
+
+* [AEQUO: Enhancing the Energy Efficiency in Private Clouds Using Compute and Network Power Management Functions](https://www.researchgate.net/publication/280248032_AEQUO_Enhancing_the_Energy_Efficiency_in_Private_Clouds_Using_Compute_and_Network_Power_Management_Functions)
+* [Energieverbrauch von Live-Migrationen in OpenStack-basierten Private-Cloud-Umgebungen](https://www.researchgate.net/publication/331802641_Energieverbrauch_von_Live-Migrationen_in_OpenStack-basierten_Private-Cloud-Umgebungen)
+* [Monitoring VMware-based Virtual Infrastructures with OpenNMS](https://www.researchgate.net/publication/256481955_Monitoring_VMware-based_Virtual_Infrastructures_with_OpenNMS)
+{{< /card >}}
+{{< card title="Lecturer" meta="2011 to 2015" tags="Distributed systems, Network communication, Network and system monitoring, Configuration management, Cisco IP telephony, CCNA" >}}Computer Science department at University of Applied Sciences Fulda. Volunteered in lab documentation for the CCNP course program.{{< /card >}}
+{{< /cards >}}
