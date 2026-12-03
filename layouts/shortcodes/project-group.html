@@ -1,0 +1,9 @@
+{{- /*
+  Copyright 2026 Ronny Trommer <ronny@no42.org>
+  SPDX-License-Identifier: CC-BY-NC-SA-4.0
+*/ -}}
+{{- /* A named group of project cards. color: violet, blue, green or rainbow. */ -}}
+<h4 class="abt-grp">{{ .Get "name" }}</h4>
+<div class="abt-grid abt-cat-{{ .Get "color" | default "violet" }}">
+{{ .Inner }}
+</div>

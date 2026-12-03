@@ -1,0 +1,709 @@
+/*
+ * Copyright 2026 Ronny Trommer <ronny@no42.org>
+ * SPDX-License-Identifier: CC-BY-NC-SA-4.0
+ */
+
+/* Project cards, career chart and timelines for the about page.
+   The markup comes from the shortcodes in layouts/shortcodes. js/about.js adds the motion. */
+
+.abt-grid, .abt-career, .abt-tl, .abt-legend {
+    --abt-navy: #1d1f38;
+    --abt-purple: #7a2cc0;
+    --abt-pink: #e597b5;
+    --abt-ink: #2b2d42;
+    --abt-mute: #6b6f85;
+    --abt-wash: #f6f4fb;
+    --abt-paper: #fff;
+    --abt-rule: #e4e1ef;
+    --abt-tint: #fcebf3;
+    --abt-tint-ink: #a03bb0;
+    --abt-grad: linear-gradient(135deg, #4f2bc4, #9b36b8 55%, #e597b5);
+}
+
+.dark-mode .abt-grid, .dark-mode .abt-career, .dark-mode .abt-tl, .dark-mode .abt-legend {
+    --abt-navy: #f1effa;
+    --abt-purple: #c79cf0;
+    --abt-ink: #dddbe9;
+    --abt-mute: #a7a4be;
+    --abt-wash: #2d2b3a;
+    --abt-paper: #222;
+    --abt-rule: #3a3849;
+    --abt-tint: #3b2535;
+    --abt-tint-ink: #e9a6c6;
+}
+
+.abt-grid, .abt-grid *, .abt-grid *::before, .abt-grid *::after,
+.abt-career, .abt-career *, .abt-career *::before, .abt-career *::after,
+.abt-tl, .abt-tl *, .abt-tl *::before, .abt-tl *::after {
+    box-sizing: border-box;
+}
+
+/* Section headings, only on a page that uses these components. */
+.content:has(.abt-tl, .abt-grid) h3 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 2.6em 0 1.1em;
+    font-size: 0.85em;
+    line-height: 1.5;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: #7a2cc0;
+}
+
+.content:has(.abt-tl, .abt-grid) h3::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+    border-radius: 2px;
+    background: linear-gradient(135deg, #4f2bc4, #9b36b8 55%, #e597b5);
+    opacity: 0.35;
+}
+
+.dark-mode .content:has(.abt-tl, .abt-grid) h3 {
+    color: #c79cf0;
+}
+
+/* Text links inside the components take the violet of the header, not the theme's green.
+   The selectors are this long to outrank the theme's own link rules, also in dark mode. */
+article .content .abt-tl a, article .content .abt-desc a,
+.dark-mode article .content .abt-tl a, .dark-mode article .content .abt-desc a {
+    color: var(--abt-purple);
+}
+
+/* ---- Project cards ---- */
+
+.content h4.abt-grp {
+    margin: 1.5em 0 0.6em;
+    font-size: 1em;
+    font-weight: 700;
+}
+
+.abt-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 0.5em;
+}
+
+/* One colour per category: the bar on the card and the tech label. */
+.abt-cat-violet  { --abt-bar: linear-gradient(180deg, #4f2bc4, #9b36b8 55%, #e597b5); --abt-key: #a03bb0; }
+.abt-cat-blue    { --abt-bar: linear-gradient(180deg, #1d5fd1, #3cc6e8); --abt-key: #1d5fd1; }
+.abt-cat-green   { --abt-bar: linear-gradient(180deg, #1f8a4c, #8fd16a); --abt-key: #1f8a4c; }
+.abt-cat-rainbow { --abt-bar: linear-gradient(180deg, #ff5d5d, #ffa53c 25%, #ffd93b 50%, #4fcf70 75%, #3c9dff); --abt-key: #e0567a; }
+
+.dark-mode .abt-cat-violet { --abt-key: #d98be6; }
+.dark-mode .abt-cat-blue   { --abt-key: #6fb4ff; }
+.dark-mode .abt-cat-green  { --abt-key: #7fd08f; }
+
+.content .abt-pc {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    overflow: hidden;
+    padding: 13px 16px 14px 20px;
+    border-radius: 10px;
+    background: var(--abt-wash);
+    color: var(--abt-ink);
+    text-decoration: none;
+    transition: transform 0.18s, box-shadow 0.18s;
+}
+
+.abt-pc::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 5px;
+    background: var(--abt-bar);
+    transition: width 0.18s;
+}
+
+/* "article" and "a" are here to outrank the theme's underline on hover. */
+.content .abt-pc:hover, article .content a.abt-pc:hover {
+    text-decoration: none;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(79, 43, 196, 0.18);
+}
+
+.abt-pc:hover::before {
+    width: 9px;
+}
+
+.abt-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.abt-top b {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-size: 1em;
+    line-height: 1.4;
+    color: var(--abt-navy);
+}
+
+.abt-top i {
+    flex: none;
+    font-style: normal;
+    font-size: 0.65em;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--abt-key);
+}
+
+.abt-desc {
+    font-size: 0.85em;
+    line-height: 1.45;
+    color: var(--abt-mute);
+}
+
+.content .abt-desc p {
+    margin: 0;
+}
+
+.content .abt-desc ul {
+    margin: 8px 0 0;
+    padding-left: 1.2em;
+}
+
+.content .abt-desc li {
+    margin: 0 0 4px;
+}
+
+/* Info cards: same look as a project card, but not a link, and with tags. */
+.content .abt-card:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.abt-card:hover::before {
+    width: 5px;
+}
+
+.abt-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.abt-tag {
+    padding: 2px 9px;
+    border-radius: 10px;
+    background: var(--abt-paper);
+    font-size: 0.75em;
+    line-height: 1.5;
+    color: var(--abt-ink);
+}
+
+/* ---- Career chart: one lane per category, bars placed by year ---- */
+
+.abt-career {
+    --abt-lab: 124px;
+    position: relative;
+    margin: 0 0 2em;
+}
+
+.abt-lane {
+    display: grid;
+    grid-template-columns: var(--abt-lab) minmax(0, 1fr);
+    align-items: center;
+    height: 34px;
+}
+
+.abt-lab {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 0.75em;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--abt-navy);
+}
+
+.abt-lab::before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--abt-c);
+}
+
+.abt-row {
+    position: relative;
+    height: 22px;
+    border-radius: 11px;
+    background:
+        repeating-linear-gradient(90deg, transparent 0, transparent calc(25% - 1px), var(--abt-rule) calc(25% - 1px), var(--abt-rule) 25%),
+        var(--abt-wash);
+}
+
+.abt-bar {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 11px;
+    background: var(--abt-c);
+    box-shadow: inset 0 0 0 2px var(--abt-paper);
+    cursor: pointer;
+    transform-origin: left center;
+    transition: filter 0.15s, transform 0.15s;
+}
+
+.abt-anim .abt-bar {
+    transform: scaleX(0);
+    opacity: 0;
+}
+
+.abt-anim.abt-go .abt-bar {
+    animation: abt-grow 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    animation-delay: calc(var(--abt-i, 0) * 70ms);
+}
+
+.abt-anim.abt-done .abt-bar {
+    animation: none;
+    transform: none;
+    opacity: 1;
+}
+
+.abt-career .abt-bar:hover, .abt-career .abt-bar:focus-visible {
+    z-index: 2;
+    outline: none;
+    filter: brightness(1.15);
+    transform: scaleY(1.25);
+}
+
+.abt-cur::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 5px;
+    width: 8px;
+    height: 8px;
+    margin-top: -4px;
+    border-radius: 50%;
+    background: #fff;
+    animation: abt-blink 1.8s infinite;
+}
+
+@keyframes abt-grow {
+    from { transform: scaleX(0); opacity: 0; }
+    to { transform: scaleX(1); opacity: 1; }
+}
+
+@keyframes abt-blink {
+    50% { opacity: 0.25; }
+}
+
+.abt-ticks {
+    position: relative;
+    height: 24px;
+    margin-left: var(--abt-lab);
+}
+
+.abt-ticks span {
+    position: absolute;
+    top: 6px;
+    transform: translateX(-50%);
+    font-size: 0.7em;
+    line-height: 16px;
+    white-space: nowrap;
+    color: var(--abt-mute);
+}
+
+.abt-ticks span:first-child { transform: none; }
+.abt-ticks span:last-child { transform: translateX(-100%); }
+
+.abt-hint {
+    margin: 4px 0 0 var(--abt-lab);
+    font-size: 0.75em;
+    color: var(--abt-mute);
+}
+
+.abt-tip {
+    position: absolute;
+    z-index: 5;
+    width: 250px;
+    padding: 10px 13px 11px;
+    border-radius: 10px;
+    background: #1d1f38;
+    color: #fff;
+    font-size: 0.8em;
+    line-height: 1.4;
+    box-shadow: 0 10px 26px rgba(29, 31, 56, 0.3);
+    pointer-events: none;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.15s, transform 0.15s;
+}
+
+.abt-tip.abt-on {
+    opacity: 1;
+    transform: none;
+}
+
+.abt-tip::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: var(--abt-ax, 50%);
+    width: 12px;
+    height: 12px;
+    margin-left: -6px;
+    background: #1d1f38;
+    transform: rotate(45deg);
+}
+
+.abt-tip .abt-k {
+    display: inline-block;
+    padding: 0 7px;
+    border-radius: 8px;
+    background: var(--abt-c);
+    font-size: 0.75em;
+    line-height: 16px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.abt-tip b {
+    display: block;
+    margin-top: 5px;
+    font-size: 1.15em;
+    line-height: 1.3;
+}
+
+.abt-tip .abt-y {
+    font-weight: 700;
+    color: #e597b5;
+}
+
+.abt-tip .abt-d {
+    display: block;
+    margin-top: 2px;
+    color: #c9c6e4;
+}
+
+/* ---- Timeline: spine in the centre, entries alternate left and right ---- */
+
+.abt-tl {
+    --abt-gut: 64px;
+    margin: 1.5em 0 0.5em;
+}
+
+.abt-ev {
+    --abt-d: calc(var(--abt-s, 0) * 120ms + 100ms);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--abt-gut) minmax(0, 1fr);
+    align-items: start;
+    padding-bottom: 14px;
+}
+
+.abt-ev:last-child, .abt-ev.abt-last { padding-bottom: 0; }
+.abt-ev[hidden] { display: none; }
+.abt-ev > * { grid-row: 1; }
+.abt-ev > .abt-axis, .abt-ev > .abt-body { grid-row: 1 / span 2; }
+
+/* The line segment and the dot live in the same box, so they share one centre. */
+.abt-axis {
+    grid-column: 2;
+    align-self: stretch;
+    position: relative;
+    min-height: 48px;
+    margin-bottom: -14px;
+}
+
+.abt-ev:last-child .abt-axis, .abt-ev.abt-last .abt-axis { margin-bottom: 0; }
+
+.abt-axis::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: calc(50% - 2px);
+    width: 4px;
+    background: linear-gradient(180deg, var(--abt-p, #7a2cc0), var(--abt-a, #7a2cc0) 24px, var(--abt-n, #7a2cc0));
+    transform-origin: top;
+    transition: transform 0.3s linear calc(var(--abt-s, 0) * 120ms);
+}
+
+.abt-ev:first-child .abt-axis::before, .abt-ev.abt-first .abt-axis::before { top: 24px; }
+.abt-ev:last-child .abt-axis::before, .abt-ev.abt-last .abt-axis::before { bottom: auto; height: 24px; }
+.abt-ev.abt-first.abt-last .abt-axis::before { display: none; }
+
+.abt-axis::after {
+    content: "";
+    position: absolute;
+    top: 11px;
+    left: calc(50% - 13px);
+    width: 26px;
+    height: 26px;
+    border: 4px solid var(--abt-kc, var(--abt-a, #7a2cc0));
+    border-radius: 50%;
+    background: var(--abt-paper);
+    box-shadow: 0 0 0 4px var(--abt-paper);
+    transition: transform 0.45s cubic-bezier(0.3, 1.6, 0.5, 1) var(--abt-d);
+}
+
+.abt-now .abt-axis::after { background: var(--abt-pink); }
+
+.abt-yr {
+    grid-column: 1;
+    padding-top: 12px;
+    text-align: right;
+    font-size: 1.35em;
+    line-height: 24px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    color: var(--abt-navy);
+    transition: opacity 0.5s var(--abt-d);
+}
+
+.abt-yr small {
+    display: block;
+    font-size: 0.55em;
+    line-height: 16px;
+    font-weight: 600;
+    letter-spacing: 0;
+    color: var(--abt-mute);
+}
+
+.abt-body {
+    grid-column: 3;
+    padding: 12px 16px 13px;
+    border-radius: 10px;
+    background: var(--abt-wash);
+    transition: opacity 0.5s var(--abt-d), transform 0.5s var(--abt-d), box-shadow 0.2s;
+}
+
+/* One colour per category: the dot, the edge of the card that faces the spine, and the label. */
+.abt-k-work         { --abt-kc: #4f2bc4; --abt-kt: #4f2bc4; }
+.abt-k-publication  { --abt-kc: #1d7fd1; --abt-kt: #1668ad; }
+.abt-k-talk         { --abt-kc: #0d9aa3; --abt-kt: #0b7f87; }
+.abt-k-education    { --abt-kc: #cf63a6; --abt-kt: #b0478a; }
+.abt-k-volunteering { --abt-kc: #1f8a4c; --abt-kt: #1f8a4c; }
+
+.dark-mode .abt-k-work         { --abt-kt: #a99bf5; }
+.dark-mode .abt-k-publication  { --abt-kt: #6fb4ff; }
+.dark-mode .abt-k-talk         { --abt-kt: #5fd0d8; }
+.dark-mode .abt-k-education    { --abt-kt: #eba0cd; }
+.dark-mode .abt-k-volunteering { --abt-kt: #7fd08f; }
+
+.abt-ev[class*="abt-k-"] .abt-body { border-left: 4px solid var(--abt-kc); }
+.abt-ev.abt-l[class*="abt-k-"] .abt-body { border-left: 0; border-right: 4px solid var(--abt-kc); }
+
+.abt-kind {
+    display: block;
+    font-size: 0.65em;
+    line-height: 16px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--abt-kt);
+}
+
+/* The key above the timeline. Each entry is a button that filters the timeline to its category. */
+.abt-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 0 0 1.2em;
+}
+
+.abt-legend[hidden] { display: none; }
+
+.content .abt-legend .abt-f {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    height: auto;
+    margin: 0;
+    padding: 5px 13px;
+    border: 1px solid var(--abt-rule);
+    border-radius: 16px;
+    box-sizing: border-box;
+    background: transparent;
+    font: inherit;
+    font-size: 0.8em;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--abt-ink);
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.abt-f[class*="abt-k-"]::before {
+    content: "";
+    box-sizing: border-box;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--abt-kc);
+}
+
+.content .abt-legend .abt-f:hover, .content .abt-legend .abt-f:focus-visible {
+    border-color: var(--abt-kc, var(--abt-purple));
+    outline: none;
+}
+
+.content .abt-legend .abt-f[aria-pressed="true"] {
+    border-color: var(--abt-kc, var(--abt-purple));
+    background: var(--abt-kc, var(--abt-purple));
+    color: #fff;
+}
+
+.abt-f[aria-pressed="true"]::before { background: #fff; }
+
+/* Optional second box. It sits under the year, on the other side of the spine. */
+.abt-aside {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: 10px;
+    padding: 12px 16px 13px;
+    border-radius: 10px;
+    background: var(--abt-tint);
+    text-align: right;
+    transition: opacity 0.5s calc(var(--abt-d) + 200ms), transform 0.5s calc(var(--abt-d) + 200ms);
+}
+
+.abt-ev.abt-l .abt-aside { grid-column: 3; text-align: left; }
+
+.abt-aside b {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.7em;
+    line-height: 16px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--abt-tint-ink);
+}
+
+.abt-aside .abt-detail { color: var(--abt-ink); }
+
+/* Bold labels inside a detail stay inline. The block rule above is for the box title only. */
+.abt-aside .abt-detail strong, .abt-body .abt-detail strong { color: var(--abt-navy); }
+
+.abt-ev.abt-l .abt-yr { grid-column: 3; text-align: left; }
+.abt-ev.abt-l .abt-body { grid-column: 1; text-align: right; }
+.abt-ev:hover .abt-body { box-shadow: 0 6px 18px rgba(79, 43, 196, 0.16); }
+
+.abt-body b {
+    display: block;
+    font-size: 1em;
+    line-height: 24px;
+    color: var(--abt-navy);
+}
+
+/* Link symbol behind a title. */
+.abt-ext {
+    margin-left: 4px;
+    font-size: 0.7em;
+    vertical-align: 1px;
+    opacity: 0.75;
+}
+
+.abt-ext:hover {
+    opacity: 1;
+}
+
+.abt-detail {
+    font-size: 0.875em;
+    line-height: 1.45;
+    color: var(--abt-mute);
+}
+
+/* A detail written as a list shows as separate lines, without bullets. */
+.content .abt-detail ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.content .abt-detail li {
+    margin: 0;
+}
+
+.content .abt-detail p {
+    margin: 0;
+}
+
+.abt-chip {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 1px 8px;
+    border-radius: 10px;
+    background: var(--abt-paper);
+    font-size: 0.65em;
+    line-height: 16px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--abt-purple);
+}
+
+/* Build-up. Each entry appears when it scrolls into view. Entries that arrive together
+   follow each other: --abt-s is their place in that group. The hidden start state applies
+   only once js/about.js has marked the timeline, so the page stays readable without JavaScript. */
+.abt-anim .abt-axis::before { transform: scaleY(0); }
+.abt-anim .abt-axis::after { transform: scale(0); }
+.abt-anim .abt-yr { opacity: 0; }
+.abt-anim .abt-body { opacity: 0; transform: translateX(26px); }
+.abt-anim .abt-aside { opacity: 0; transform: translateY(12px); }
+.abt-anim .abt-ev.abt-l .abt-body { transform: translateX(-26px); }
+
+.abt-anim .abt-go .abt-axis::before { transform: scaleY(1); }
+.abt-anim .abt-go .abt-axis::after { transform: scale(1); }
+.abt-anim .abt-go .abt-yr { opacity: 1; }
+.abt-anim .abt-ev.abt-go .abt-body, .abt-anim .abt-ev.abt-go .abt-aside { opacity: 1; transform: none; }
+.abt-anim .abt-now.abt-go .abt-axis::after { animation: abt-pulse 2.2s 1s infinite; }
+
+@keyframes abt-pulse {
+    0%, 100% { box-shadow: 0 0 0 4px var(--abt-paper), 0 0 0 6px rgba(229, 151, 181, 0.55); }
+    50% { box-shadow: 0 0 0 4px var(--abt-paper), 0 0 0 13px rgba(229, 151, 181, 0); }
+}
+
+/* ---- Narrow screens: spine on the left, everything in one column ---- */
+
+@media (max-width: 720px) {
+    .abt-grid { grid-template-columns: minmax(0, 1fr); }
+
+    .abt-career { --abt-lab: 0px; }
+    .abt-lane { grid-template-columns: minmax(0, 1fr); height: auto; margin-bottom: 8px; }
+    .abt-lab { margin-bottom: 3px; }
+
+    .abt-tl { --abt-gut: 34px; }
+    .abt-ev { grid-template-columns: var(--abt-gut) minmax(0, 1fr); padding-bottom: 16px; }
+    .abt-ev > * { grid-row: auto; }
+    .abt-ev > .abt-axis { grid-column: 1; grid-row: 1 / span 3; min-height: 24px; margin-bottom: -16px; }
+    .abt-axis::before { left: 9px; background: linear-gradient(180deg, var(--abt-p, #7a2cc0), var(--abt-a, #7a2cc0) 12px, var(--abt-n, #7a2cc0)); }
+    .abt-ev:first-child .abt-axis::before, .abt-ev.abt-first .abt-axis::before { top: 12px; }
+    .abt-ev:last-child .abt-axis::before, .abt-ev.abt-last .abt-axis::before { height: 12px; }
+    .abt-axis::after { top: -1px; left: -2px; }
+    .abt-yr, .abt-ev.abt-l .abt-yr { grid-column: 2; grid-row: 1; padding-top: 0; text-align: left; font-size: 1em; color: var(--abt-purple); }
+    .abt-yr small { display: inline; font-size: 1em; font-weight: 800; color: inherit; }
+    .abt-yr small::before { content: " "; }
+    .abt-ev > .abt-body, .abt-ev.abt-l > .abt-body { grid-column: 2; grid-row: 2; margin-top: 4px; text-align: left; }
+    .abt-ev[class*="abt-k-"] .abt-body, .abt-ev.abt-l[class*="abt-k-"] .abt-body { border-right: 0; border-left: 4px solid var(--abt-kc); }
+    .abt-aside, .abt-ev.abt-l .abt-aside { grid-column: 2; grid-row: 3; margin-top: 8px; text-align: left; }
+    .abt-anim .abt-body, .abt-anim .abt-ev.abt-l .abt-body { transform: translateY(12px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .abt-axis::before, .abt-axis::after, .abt-yr, .abt-body, .abt-aside, .abt-pc, .abt-bar { transition: none; }
+    .abt-anim.abt-go .abt-bar, .abt-cur::after, .abt-anim .abt-now.abt-go .abt-axis::after { animation: none; }
+    .abt-anim .abt-bar { transform: none; opacity: 1; }
+}

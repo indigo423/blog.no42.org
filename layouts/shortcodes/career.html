@@ -1,0 +1,15 @@
+{{- /*
+  Copyright 2026 Ronny Trommer <ronny@no42.org>
+  SPDX-License-Identifier: CC-BY-NC-SA-4.0
+*/ -}}
+{{- /* Career chart from the start year to the year of the build. Put career-lane shortcodes inside. */ -}}
+{{- $start := int (.Get "start") -}}
+{{- $end := now.Year -}}
+<div class="abt-career">
+{{ .Inner }}
+<div class="abt-ticks">
+{{- range seq 0 4 }}{{ $y := add $start (div (mul (sub $end $start) .) 4) }}<span style="{{ printf "left:%d%%" (mul . 25) | safeCSS }}">{{ if eq . 4 }}today{{ else }}{{ $y }}{{ end }}</span>{{ end -}}
+</div>
+<div class="abt-tip" aria-hidden="true"></div>
+<p class="abt-hint">Hover or tap a bar for details.</p>
+</div>
