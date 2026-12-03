@@ -2,8 +2,14 @@
   Copyright 2026 Ronny Trommer <ronny@no42.org>
   SPDX-License-Identifier: CC-BY-NC-SA-4.0
 */ -}}
-{{- /* A named group of project cards. color: violet, blue, green or rainbow. */ -}}
-<h4 class="abt-grp">{{ .Get "name" }}</h4>
-<div class="abt-grid abt-cat-{{ .Get "color" | default "violet" }}">
-{{ .Inner }}
+{{- /* A named group of project cards. color: violet, blue, green or rainbow.
+     The group is collapsed at first. Its summary row shows the name, the number of
+     projects and their names. A click opens the cards. open="true" starts it open. */ -}}
+{{- $inner := .Inner -}}
+{{- $names := .Store.Get "names" | default slice -}}
+<details class="abt-group abt-cat-{{ .Get "color" | default "violet" }}"{{ if eq (.Get "open") "true" }} open{{ end }}>
+<summary><span class="abt-sum-top"><b>{{ .Get "name" }}</b><i>{{ len $names }} {{ if eq (len $names) 1 }}project{{ else }}projects{{ end }}</i></span><span class="abt-sum-names">{{ delimit $names ", " }}</span></summary>
+<div class="abt-grid">
+{{ $inner }}
 </div>
+</details>

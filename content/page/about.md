@@ -21,6 +21,7 @@ The rooms have grown over the years, from a lone Amiga, to two cabled computers,
 ### Open source projects
 
 {{< project-group name="OpenNMS ecosystem" color="violet" >}}
+{{< project name="OpenNMS" url="https://github.com/OpenNMS/opennms" tech="Java" >}}Enterprise-grade open source network management platform{{< /project >}}
 {{< project name="onmsctl" url="https://onmsctl.no42.org" tech="Rust" >}}kubectl-style command line client for OpenNMS Horizon{{< /project >}}
 {{< project name="prometheus-remote-writer" url="https://labmonkeys-space.github.io/prometheus-remote-writer/" tech="Java" >}}OpenNMS plugin that writes time series to Prometheus-compatible backends{{< /project >}}
 {{< project name="ansible-opennms" url="https://github.com/opennms-forge/ansible-opennms" tech="Ansible" >}}Ansible collection that deploys OpenNMS components in your infrastructure{{< /project >}}
