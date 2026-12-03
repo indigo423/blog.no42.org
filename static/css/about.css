@@ -6,7 +6,7 @@
 /* Project cards, career chart and timelines for the about page.
    The markup comes from the shortcodes in layouts/shortcodes. js/about.js adds the motion. */
 
-.abt-grid, .abt-group, .abt-career, .abt-tl, .abt-legend {
+.abt-grid, .abt-group, .abt-story, .abt-career, .abt-tl, .abt-legend {
     --abt-navy: #1d1f38;
     --abt-purple: #7a2cc0;
     --abt-pink: #e597b5;
@@ -20,7 +20,7 @@
     --abt-grad: linear-gradient(135deg, #4f2bc4, #9b36b8 55%, #e597b5);
 }
 
-.dark-mode .abt-grid, .dark-mode .abt-group, .dark-mode .abt-career, .dark-mode .abt-tl, .dark-mode .abt-legend {
+.dark-mode .abt-grid, .dark-mode .abt-group, .dark-mode .abt-story, .dark-mode .abt-career, .dark-mode .abt-tl, .dark-mode .abt-legend {
     --abt-navy: #f1effa;
     --abt-purple: #c79cf0;
     --abt-ink: #dddbe9;
@@ -818,4 +818,53 @@ article .content .abt-tl a, article .content .abt-desc a,
     .abt-axis::before, .abt-axis::after, .abt-yr, .abt-body, .abt-aside, .abt-pc, .abt-bar { transition: none; }
     .abt-anim.abt-go .abt-bar, .abt-cur::after, .abt-anim .abt-now.abt-go .abt-axis::after { animation: none; }
     .abt-anim .abt-bar { transform: none; opacity: 1; }
+}
+
+/* ---- Story ---- */
+
+/* The rest of the about text sits behind a quiet read more link under the opening quote.
+   js/about.js hides the link of an open story and adds a show less link after the text.
+   Without the script the link stays and its label says what a click does. */
+.abt-story { margin: 0 0 30px; }
+.abt-story-body { margin-top: 18px; }
+.abt-story[open] .abt-story-more, .abt-story:not([open]) .abt-story-less { display: none; }
+.abt-story-js[open] > summary { display: none; }
+.abt-story-js[open] > .abt-story-body { margin-top: 0; }
+
+.abt-story > summary, .abt-story-close {
+    display: inline-block;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--abt-mute);
+    font: inherit;
+    font-size: 0.9em;
+    list-style: none;
+    cursor: pointer;
+}
+
+.abt-story > summary::-webkit-details-marker { display: none; }
+
+/* Small chevron after the label: down for read more, up for show less. */
+.abt-story > summary::after, .abt-story-close::after {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin: 0 0 3px 8px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: rotate(45deg);
+}
+
+.abt-story[open] > summary::after, .abt-story-close::after {
+    margin-bottom: -1px;
+    transform: rotate(-135deg);
+}
+
+.abt-story > summary:hover, .abt-story > summary:focus-visible,
+.abt-story-close:hover, .abt-story-close:focus-visible {
+    outline: none;
+    color: var(--abt-purple);
+    text-decoration: underline;
 }

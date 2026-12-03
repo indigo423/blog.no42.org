@@ -5,9 +5,27 @@
 
 /* Motion for the about page: the career chart tooltip, the timeline filter and the
    build-up of the chart and the timelines when they scroll into view. Without this script the
-   page shows everything in its final state. */
+   page shows everything in its final state. It also moves the close control of the story
+   to the end of the text. */
 (function () {
   'use strict';
+
+  /* An open story hides its read more link, so the text reads on without a break.
+     A show less link after the last paragraph closes it again. */
+  document.querySelectorAll('.abt-story').forEach(function (story) {
+    var summary = story.querySelector('summary');
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'abt-story-close';
+    button.textContent = 'Show less';
+    button.addEventListener('click', function () {
+      story.open = false;
+      summary.focus();
+      summary.scrollIntoView({ block: 'center' });
+    });
+    story.appendChild(button);
+    story.classList.add('abt-story-js');
+  });
 
   var timelines = document.querySelectorAll('.abt-tl');
   var charts = document.querySelectorAll('.abt-career');

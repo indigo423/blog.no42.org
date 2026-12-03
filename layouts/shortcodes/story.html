@@ -1,0 +1,12 @@
+{{- /*
+  Copyright 2026 Ronny Trommer <ronny@no42.org>
+  SPDX-License-Identifier: CC-BY-NC-SA-4.0
+*/ -}}
+{{- /* The rest of a long text, collapsed at first. Put the opening paragraph above it.
+     A click on the read more link opens the inner Markdown, so the text reads on from the opening. */ -}}
+<details class="abt-story">
+<summary><span class="abt-story-more">Read more</span><span class="abt-story-less">Show less</span></summary>
+<div class="abt-story-body">
+{{ .Page.RenderString (dict "display" "block") .Inner }}
+</div>
+</details>
