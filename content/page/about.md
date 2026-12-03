@@ -76,8 +76,7 @@ The rooms have grown over the years, from a lone Amiga, to two cabled computers,
 ### Timeline
 
 {{< timeline legend="true" >}}
-{{< event cat="talk" year="2024" title="Netflow mit OpenNMS" >}}openITCOCKPIT Monitoring Summit 2024. [Slides](https://speakerdeck.com/indigo/netflow-mit-opennms){{< /event >}}
-{{< event cat="work" year="2023" range="to today" title="Individual contributor and advisor" current="true" aside="What I'm doing today" >}}
+{{< event cat="work" year="Today" range="since 2023" title="Individual contributor and advisor" current="true" aside="What I'm doing today" >}}
 Individual contributor and advisor for strategic partners and stakeholders using and building the open source network monitoring platform OpenNMS Horizon/Meridian
 ---
 * **Product strategy:** shaping the OpenNMS roadmap from the requirements of key customers
@@ -86,6 +85,7 @@ Individual contributor and advisor for strategic partners and stakeholders using
 * **Partner management:** managing the business relationship with Keybird IT GmbH, the partner company that employs our team in Germany
 * **Community:** moderating the [OpenNMS Discourse](https://opennms.discourse.group) community
 {{< /event >}}
+{{< event cat="talk" year="2024" title="Netflow mit OpenNMS" >}}openITCOCKPIT Monitoring Summit 2024. [Slides](https://speakerdeck.com/indigo/netflow-mit-opennms){{< /event >}}
 {{< event cat="publication" year="2023" range="September" title="OpenNMS Horizon and Flows" tag="Article" >}}[ADMIN-Magazine Issue 77](https://www.admin-magazine.com/Archive/2023/77){{< /event >}}
 {{< event cat="publication" year="2023" range="May" title="Fischen im Fluss, Mehr Durchblick im Netzwerk mit OpenNMS Horizon und Flows" tag="Article" >}}[Linux Magazin](https://www.linux-magazin.de/magazine/2023/05/){{< /event >}}
 {{< event cat="volunteering" year="2023" title="Mentor, HHN Barcamp" >}}[Green IT & Nachhaltigkeit](https://www.hs-heilbronn.de/de/nicole.ondrusch/innovative-lehre/barcamp){{< /event >}}
