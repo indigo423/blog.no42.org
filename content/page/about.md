@@ -24,10 +24,30 @@ The rooms have grown over the years, from a lone Amiga, to two cabled computers,
 * Contact manager for our German development team and first point of contact for OpenNMS customers and partners in Europe
 * Collaborating with people across different cultures and time zones
 
-Maintainer and contributor to open source projects, including:
-* [nl6](https://nl6.eu) — load testing and performance analysis for monitoring tools
-* [Blitsbom](https://blitsbom.eu) — lightweight SBOM analysis tool for open source projects
-* [Blittermib](https://blittermib.eu) — Web based SNMP MIB browser
+### Open source projects
+
+* OpenNMS ecosystem
+  * [onmsctl](https://onmsctl.no42.org): kubectl-style command line client for OpenNMS Horizon
+  * [prometheus-remote-writer](https://labmonkeys-space.github.io/prometheus-remote-writer/): OpenNMS plugin that writes time series to Prometheus-compatible backends
+  * [ansible-opennms](https://github.com/opennms-forge/ansible-opennms): Ansible collection that deploys OpenNMS components in your infrastructure
+  * [netbox-opennms-plugin](https://github.com/no42-org/netbox-opennms-plugin): NetBox plugin that provisions nodes into OpenNMS Horizon
+  * [olab](https://github.com/opennms-forge/olab): Brings OpenNMS labs up on Proxmox VE, KVM or VMware vSphere from a small YAML spec
+  * [opennms-benchmark](https://github.com/opennms-forge/opennms-benchmark): Scripts and environments for performance testing with OpenNMS
+  * [opennms-install](https://github.com/opennms-forge/opennms-install): Quick install script for OpenNMS on common Linux systems
+  * [rrdlift](https://github.com/no42-org/rrdlift): Migrates OpenNMS RRDtool and JRobin history into Prometheus-compatible backends
+  * [stencils](https://github.com/opennms-forge/stencils): Isometric stencils for network diagrams
+* Network monitoring
+  * [nl6](https://nl6.eu): Network load simulator for SNMP, NetFlow, IPFIX, sFlow, Syslog, gNMI, NETCONF and YANG-Push, built for load testing monitoring tools
+  * [Blittermib](https://blittermib.eu): Web-based SNMP MIB browser
+  * [snmptrap-rs](https://github.com/no42-org/snmptrap-rs): Rust port of the Net-SNMP snmptrap tool with optional source IP spoofing
+  * [snmptune](https://github.com/no42-org/snmptune): Finds the SNMP max-repetitions, max-vars-per-pdu and timeout an agent can sustain
+* Data and analysis
+  * [Blitsbom](https://blitsbom.eu): SBOM analytics that runs without cloud or tracking
+  * [dn42-mmdb](https://github.com/no42-org/dn42-mmdb): Builds a GeoLite2-ASN-compatible MaxMind database from the dn42 registry
+* Just for fun
+  * [CoolModFiles](https://mods.amiga.fans): Web player for MOD music files
+  * [lcars-47](https://lcars-47.no42.org/): Accessible LCARS web component library and design token system
+  * [amiga-disk-vault](https://github.com/no42-org/amiga-disk-vault): Self-hosted manager for Amiga ADF disk images
 
 ### Research and Eduction
 
