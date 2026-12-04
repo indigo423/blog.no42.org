@@ -1,0 +1,65 @@
+/*
+ * Copyright 2026 Ronny Trommer <ronny@no42.org>
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/*
+ * Styles for the figures in "Breaking OpenNMS metric collection with SNMP".
+ * They used to be inline <style> blocks and style attributes, which the CSP
+ * blocks. The custom properties are scoped to the figure and the diagram so
+ * they do not leak onto other pages.
+ */
+
+/* Network diagram */
+svg.nd {
+  --accent: #2a78d6;
+}
+svg.nd .nd-fill { fill: var(--accent); }
+svg.nd .nd-stroke { stroke: var(--accent); }
+
+/* Figures */
+figure.viz {
+  --s1: #0072B2; --s2: #D55E00; --s3: #009E73; --s4: #E69F00; --s5: #CC79A7;
+  --line-soft:#E4EBEA; --line:#D5E0DE; --ink-3:#6F807D; --ink-2:#4C5C5A; --ink:#101817; --surface:#FFFFFF;
+}
+:root.dark-mode figure.viz {
+  --line-soft:#3A4650; --line:#4A5967; --ink-3:#98A6A3; --ink-2:#C4CECC; --ink:#EEF2F1; --surface:#2D3642;
+}
+figure.viz {
+  display: flex; flex-direction: column; gap: .55rem; margin: 0 0 2rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 3px;
+  padding: 1rem 1rem 1.1rem;
+}
+.viz-head { display: flex; flex-direction: column; gap: .15rem; }
+.viz-title { font-family: sans-serif; font-weight: 600; font-size: 1rem; color: var(--ink); }
+.viz-src { font-family: monospace; font-size: .72rem; color: var(--ink-3); }
+.viz-plot { position: relative; touch-action: pan-y; }
+.viz-plot svg { width: 100%; height: auto; display: block; }
+.viz-plot .vg { stroke: var(--line-soft); stroke-width: 1; }
+.viz-plot .vb { stroke: var(--line); stroke-width: 1; }
+.viz-plot .vr { stroke: var(--ink-3); stroke-width: 1; }
+.viz-plot .vx { stroke: var(--ink-2); stroke-width: 1; }
+.viz-plot .vt { font-family: monospace !important; font-size: 11px !important; fill: var(--ink-3) !important; font-weight: normal !important; }
+.viz-plot .vu { letter-spacing: .05em; }
+.viz-plot .vl { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.viz-plot .va { stroke: none; fill-opacity: .1; }
+.viz-plot .vl.s1 { stroke: var(--s1); } .viz-plot .va.s1 { fill: var(--s1); }
+.viz-plot .vl.s2 { stroke: var(--s2); } .viz-plot .va.s2 { fill: var(--s2); }
+.viz-plot .vl.s3 { stroke: var(--s3); } .viz-plot .va.s3 { fill: var(--s3); }
+.viz-legend { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-family: monospace !important; font-size: .74rem !important; color: var(--ink-2) !important; font-weight: normal !important; }
+.vk { display: inline-flex; align-items: center; gap: .45rem; }
+.vk i { display: inline-block; width: 16px; height: 0; border-top: 2px solid; border-radius: 1px; }
+.vk i.s1 { border-color: var(--s1); } .vk i.s2 { border-color: var(--s2); } .vk i.s3 { border-color: var(--s3); }
+.viz-tip {
+  position: absolute; pointer-events: none; z-index: 3;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 3px;
+  box-shadow: 0 1px 2px rgba(16,24,23,.05); padding: .5rem .7rem; min-width: 150px;
+  font-family: monospace; font-size: .72rem; color: var(--ink-2);
+}
+.viz-tip .tt { color: var(--ink-3); margin-bottom: .3rem; }
+.viz-tip .tr { display: flex; align-items: center; gap: .45rem; padding: .08rem 0; }
+.viz-tip .tr i { width: 12px; height: 0; border-top: 2px solid; flex: none; }
+.viz-tip .tr i.s1 { border-color: var(--s1); } .viz-tip .tr i.s2 { border-color: var(--s2); } .viz-tip .tr i.s3 { border-color: var(--s3); }
+.viz-tip .tr b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; margin-left: auto; padding-left: .8rem; }
+/* The crosshair is shown by viz.js through the inline style property. */
+.viz-plot .vx { visibility: hidden; }
