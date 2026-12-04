@@ -22,7 +22,7 @@ disqusShortname = ""
   # Files are relative to the static/ directory or a URL.
   # Files are imported in the order they appear here, after
   # theme.css and theme.js, respectively.
-  css_modules = ["css/header-waves.css", "css/about.css"]
+  css_modules = ["css/chroma.css", "css/code.css", "css/header-waves.css", "css/about.css"]
   js_modules = ["js/header-waves.js", "js/about.js"]
 
   # Description and meta data for the search engines
@@ -175,6 +175,9 @@ disqusShortname = ""
     typographer = true
   [markup.highlight]
     style = 'monokailight'
+    # Emit CSS classes, not style attributes. The CSP blocks inline styles.
+    # static/css/chroma.css holds the matching rules.
+    noClasses = false
 
 [module]
   [[module.imports]]

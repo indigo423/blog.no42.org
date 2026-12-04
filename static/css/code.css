@@ -1,0 +1,17 @@
+/*
+ * Copyright 2026 Ronny Trommer <ronny@no42.org>
+ * SPDX-License-Identifier: CC-BY-NC-SA-4.0
+ */
+
+/*
+ * Hugo used to write these values as inline styles on every code block, and
+ * inline styles beat the theme. The CSP blocks inline styles, so the same
+ * values live here with enough specificity to beat the theme the same way.
+ * The colors come from the monokailight style in chroma.css.
+ */
+.highlight pre.chroma {
+  color: #272822;
+  background-color: #fafafa;
+  -moz-tab-size: 4;
+  tab-size: 4;
+}
