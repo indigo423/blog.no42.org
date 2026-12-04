@@ -1,4 +1,5 @@
-Contact: mailto:security@no42.org
+Contact: mailto:ronny@no42.org
+Encryption: https://blog.no42.org/.well-known/pgp-key.txt
 Expires: 2027-12-04T00:00:00.000Z
 Preferred-Languages: en, de
 Canonical: https://blog.no42.org/.well-known/security.txt
