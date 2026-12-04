@@ -1,0 +1,4 @@
+Contact: mailto:security@no42.org
+Expires: 2027-12-04T00:00:00.000Z
+Preferred-Languages: en, de
+Canonical: https://blog.no42.org/.well-known/security.txt
