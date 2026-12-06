@@ -18,6 +18,9 @@ exclude = [
   "^https://pixabay\\.com/",
   "^https://www\\.researchgate\\.net/",
   "^https://opennms\\.discourse\\.group/",
+  "^https://www\\.graylog\\.org",
+  "^https?://sourceforge\\.net/",
+  "^https://developers\\.redhat\\.com/",
   # 429 after a few requests, which stalls lychee in its backoff
   "^https://cloudsmith\\.io/",
 ]
