@@ -55,7 +55,7 @@ The rooms have grown over the years, from a lone Amiga, to two cabled computers,
 
 ### Contributions to other projects
 
-{{< project-group name="Merged pull requests" color="blue" open="true" >}}
+{{< project-group name="Merged pull requests" color="blue" >}}
 {{< project name="NetCalyx" url="https://github.com/network-analytics/NetCalyx" tech="Rust" >}}Added a Dockerfile for the collector and fixed the sample configuration{{< /project >}}
 {{< project name="grafana-ansible-collection" url="https://github.com/grafana/grafana-ansible-collection" tech="Ansible" >}}Removed the retired grafana_agent and promtail roles, repaired the Molecule tests and the linting{{< /project >}}
 {{< project name="Perses Helm chart" url="https://github.com/perses/helm-charts" tech="Helm" >}}Made authentication and cookie settings configurable, refactored the Kubernetes labels and kept up with new Perses versions{{< /project >}}
