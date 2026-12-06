@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: CC-BY-NC-SA-4.0
 
 # The Hugo version lives here and nowhere else.
-FROM ghcr.io/gohugoio/hugo:v0.171.0@sha256:e9236ddd7ab95f459dc967b81cfb4959ce95a96fd1752eed7ed47d13ce27e468 AS build
+FROM ghcr.io/gohugoio/hugo:v0.171.1@sha256:1c89f0304273b880e31c912a3bdadd2654d9cd2bbcb1de1b9c53381bb1c8034a AS build
 # Hugo writes resources/_gen and a lock file into the source tree.
 USER root
 WORKDIR /src
