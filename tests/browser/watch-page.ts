@@ -3,6 +3,8 @@
 import type { Page } from '@playwright/test';
 
 // The built pages link to PRODUCTION. The container under test answers on LOCAL.
+// The test shares the container's network, so LOCAL is nginx's own port.
+// The host port that "make run" publishes does not matter here.
 const PRODUCTION = 'https://blog.no42.org/';
 export const LOCAL = 'http://localhost:8080/';
 

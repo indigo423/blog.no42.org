@@ -43,6 +43,12 @@ test('ignores third-party resources', async ({ page }) => {
   expect(failures).toEqual([]);
 });
 
+test('blocks third-party requests', async ({ page }) => {
+  // The container under another host name: reachable, but not the blog's origin.
+  await failuresOf(page, `<img src="http://127.0.0.1:8080/favicon-32x32.png">`);
+  expect(await page.evaluate(() => document.images[0].naturalWidth)).toBe(0);
+});
+
 test('passes a clean page', async ({ page }) => {
   expect(await failuresOf(page, `<p>hello</p>`)).toEqual([]);
 });
