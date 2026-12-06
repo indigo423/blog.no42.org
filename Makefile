@@ -25,12 +25,19 @@ stop:
 smoke:
 	scripts/smoke.sh http://localhost:$(PORT)
 
-# Both link checks need the container from "make run".
+# The link checks and the browser test need the container from "make run".
 test-links:
 	scripts/check-links.sh
 
 test-links-external:
 	scripts/check-links.sh --external
+
+# Opens every page of the running blog-local container in Chromium.
+test-browser:
+	@[ "$$(docker inspect -f '{{.State.Running}}' blog-local 2>/dev/null)" = true ] || \
+	  { echo "blog-local is not running, start it with: make run"; exit 1; }
+	docker build -q -t blog-test-browser:local tests/browser
+	docker run --rm --network container:blog-local blog-test-browser:local
 
 publish:
 	docker buildx build --push --platform linux/amd64 \
