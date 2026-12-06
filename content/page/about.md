@@ -53,6 +53,17 @@ The rooms have grown over the years, from a lone Amiga, to two cabled computers,
 {{< project name="amiga-disk-vault" url="https://github.com/no42-org/amiga-disk-vault" tech="Amiga" >}}Self-hosted manager for Amiga ADF disk images{{< /project >}}
 {{< /project-group >}}
 
+### Contributions to other projects
+
+{{< project-group name="Merged pull requests" color="blue" open="true" >}}
+{{< project name="NetCalyx" url="https://github.com/network-analytics/NetCalyx" tech="Rust" >}}Added a Dockerfile for the collector and fixed the sample configuration{{< /project >}}
+{{< project name="grafana-ansible-collection" url="https://github.com/grafana/grafana-ansible-collection" tech="Ansible" >}}Removed the retired grafana_agent and promtail roles, repaired the Molecule tests and the linting{{< /project >}}
+{{< project name="Perses Helm chart" url="https://github.com/perses/helm-charts" tech="Helm" >}}Made authentication and cookie settings configurable, refactored the Kubernetes labels and kept up with new Perses versions{{< /project >}}
+{{< project name="containerlab" url="https://github.com/srl-labs/containerlab" tech="Go" >}}Enabled an interface that was administratively down in the srl02 lab example{{< /project >}}
+{{< project name="ktranslate" url="https://github.com/kentik/ktranslate" tech="Go" >}}Made the MaxMind download script check for a missing key and create its config directory{{< /project >}}
+{{< project name="FRRouting" url="https://github.com/FRRouting/frr" tech="C" >}}Fixed the Docker-based Alpine build{{< /project >}}
+{{< /project-group >}}
+
 ### Places I've worked
 
 {{< career start="1998" >}}
