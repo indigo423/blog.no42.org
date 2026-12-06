@@ -14,6 +14,10 @@ timeout = 20
 exclude = [
   # 999 for every automated request
   "^https://www\\.linkedin\\.com/",
+  # 403 for automated requests
+  "^https://pixabay\\.com/",
+  "^https://www\\.researchgate\\.net/",
+  "^https://opennms\\.discourse\\.group/",
   # 429 after a few requests, which stalls lychee in its backoff
   "^https://cloudsmith\\.io/",
 ]
