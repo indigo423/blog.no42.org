@@ -7,7 +7,7 @@ author: "Ronny Trommer"
 noSummary: false
 ---
 
-In OpenNMS Horizon 28+ is now a [PrometheusCollector](https://docs.opennms.com/horizon/28.0.1/operation/performance-data-collection/collectors/prometheus.html) available.
+In OpenNMS Horizon 28+ is now a [PrometheusCollector](https://docs.opennms.com/horizon/latest/reference/performance-data-collection/collectors/prometheus.html) available.
 It scrapes the metrics from the provided exporter pages and allows to add data collections.
 As of speaking today it is not 100% feature complete, scraping data types like histograms is not implemented yet.
 If you want to play around here is a quick way to get the Linux [Node_Exporter](https://github.com/prometheus/node_exporter) installed.

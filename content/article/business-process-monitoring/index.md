@@ -16,7 +16,7 @@ Stattdessen versuchen verschiedene Anbieter ihre NMS-Anwendungen und Tools, durc
 
 Ich behaupte, dass jedes Management- oder Monitoring-Tool (wie bspw.: [OpenNMS](https://web.archive.org/web/20091226134837/http://www.opennms.org/), [Nagios](https://web.archive.org/web/20091226134837/http://www.nagios.org/), [Icinga](https://web.archive.org/web/20091226134837/http://www.icinga.org/), [Zabbix](https://web.archive.org/web/20091226134837/http://www.zabbix.org/), [Zenoss](https://web.archive.org/web/20091226134837/http://www.zenoss.com/) ...), mit der Fähigkeit eigene Skripte oder Programme auszuführen, zum Business Process Monitoring genutzt werden können.
 Letztendlich liegt es an der Fähigkeit des Monitor-Entwicklers, wie gut er die Abläufe oder Prozesse in einem Unternehmen versteht und im Monitor (Skript/Programm) abbilden kann.
-Wer nach Business Process Monitoring sucht, wird vermutlich erst einmal einen haufen [Marketing-Unterlagen](https://web.archive.org/web/20091226134837/https://h10078.www1.hp.com/cda/hpms/display/main/hpms_content.jsp?zn=bto&cp=1-11-15-25^4749_4000_100) stoßen, die nichts ausser Luftvokabular enthalten.
+Wer nach Business Process Monitoring sucht, wird vermutlich erst einmal einen haufen Marketing-Unterlagen stoßen, die nichts ausser Luftvokabular enthalten.
 Das ganze ist auch ziemlich logisch, schließlich kann man den Test eines Geschäftsprozesses nicht mit einem einfachen ping-Test vergleichen.
 Es gibt für die Parametrisierung eben eine ganze Menge "Kommt-ganz-darauf-an´s" zu klären. Die Wahl des Tools sehe ich daher eher zweitrangig.
 Wie so oft, liegt für mich der Anbieter vorn, abgesehen vom Preis ;), der die Anforderungen am besten versteht und mit seinem Monitoring-Tool effizient umgehen kann.

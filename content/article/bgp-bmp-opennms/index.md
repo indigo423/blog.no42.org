@@ -49,7 +49,7 @@ Having a playground to evaluate the functionality easily which was the driver fo
 ## Milestone 2: OpenBMP application
 Implement the functionality of the OpenBMP application in OpenNMS Telemetryd to consume the BMP data from Kafka.
 The persistence should be in the same way, so you can just use the existing Grafana dashboards as you would use for OpenBMP.
-By writing the code in our OSGi framework you can run the code persisting performance metrics [distributed on Sentinels](https://docs.opennms.com/horizon/33/reference/telemetryd/protocols/bmp/persisting-adapter.html#run-bmp-sentinel).
+By writing the code in our OSGi framework you can run the code persisting performance metrics [distributed on Sentinels](https://docs.opennms.com/horizon/latest/reference/telemetryd/protocols/bmp/persisting-adapter.html#run-bmp-sentinel).
 
 ## Milestone 3: Metrics to the OpenNMS time series framework
 Instead of using the opinionated schema for time series and state information from OpenBMP, the time series needs to be handled from OpenNMS internally in the same way as any other time series data.
@@ -62,10 +62,10 @@ To associate BMP messages to a Node in the OpenNMS inventory the source IP addre
 We had to relax this constraint and added a meta field (`metaDataNodeLookup`) on a Node with the BGP ID to associate a message to a Node instead of the source IP address.
 
 There are two adapters available:
-* [BMP Telemetry Adapter](https://docs.opennms.com/horizon/33/reference/telemetryd/protocols/bmp/adapter.html): handling metrics persisted as time series data
-* [BMP Peer Status Adapter](https://docs.opennms.com/horizon/33/reference/telemetryd/protocols/bmp/peer-status.html): handling the BGP peer state messages and create a peer up/down alarm workflow
+* [BMP Telemetry Adapter](https://docs.opennms.com/horizon/latest/reference/telemetryd/protocols/bmp/adapter.html): handling metrics persisted as time series data
+* [BMP Peer Status Adapter](https://docs.opennms.com/horizon/latest/reference/telemetryd/protocols/bmp/peer-status.html): handling the BGP peer state messages and create a peer up/down alarm workflow
 
-We have kept the OpenBMP integration in the code base which allows you to integrate with [OpenBMP](https://docs.opennms.com/horizon/33/reference/telemetryd/protocols/bmp/integration-adapter.html) via Kafka.
+We have kept the OpenBMP integration in the code base which allows you to integrate with [OpenBMP](https://docs.opennms.com/horizon/latest/reference/telemetryd/protocols/bmp/integration-adapter.html) via Kafka.
 
 ☢️ Those features were introduced somewhere around 2020.
 A lot of things moved along in the last 5 years.

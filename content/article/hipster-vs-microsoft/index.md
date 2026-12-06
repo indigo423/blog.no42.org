@@ -11,9 +11,9 @@ This week was great, [Microsoft](https://www.microsoft.com) bought [GitHub](http
 All the Hipsters went crazy and a lot of open-source people move now their repos to [GitLab](https://gitlab.com).
 There is even a Hashtag [#movingtogitlab](https://twitter.com/hashtag/movingtogitlab?src=hash) floating around.
 
-[![GitLab importer statistics](/images/gitlab-importer-movingtogitlab.png)](https://monitor.gitlab.net/dashboard/db/github-importer?orgId=1)
+[![GitLab importer statistics](/images/gitlab-importer-movingtogitlab.png)](https://web.archive.org/web/20180605/https://monitor.gitlab.net/dashboard/db/github-importer?orgId=1)
 
-The [GitLab importer](https://monitor.gitlab.net/dashboard/db/github-importer?orgId=1) showed significant peaks when the news broke out.
+The [GitLab importer](https://web.archive.org/web/20180605/https://monitor.gitlab.net/dashboard/db/github-importer?orgId=1) showed significant peaks when the news broke out.
 What the hell happened?
 
 ## GitHub is the new SourceForge

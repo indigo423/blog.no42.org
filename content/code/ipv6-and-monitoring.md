@@ -76,7 +76,7 @@ Links around this topic:
 
 * [IPv6 autoconfiguration in a nutshell](http://www.finnie.org/2012/06/10/ipv6-autoconfiguration-in-a-nutshell/)
 * [ICMPv6 and Router Advertisements](https://community.infoblox.com/t5/IPv6-Center-of-Excellence/Why-You-Must-Use-ICMPv6-Router-Advertisements-RAs/ba-p/3416)
-* [IPv6 Address Auto configuration Process](http://computernetworkingnotes.com/ipv6-features-concepts-and-configurations/install-ipv6.html)
-* [IPv6 Stateless Autoconfiguration](https://sites.google.com/site/amitsciscozone/home/important-tips/ipv6/ipv6-stateless-autoconfiguration)
+* [IPv6 Address Auto configuration Process](https://web.archive.org/web/20160323/http://computernetworkingnotes.com/ipv6-features-concepts-and-configurations/install-ipv6.html)
+* [IPv6 Stateless Autoconfiguration](https://web.archive.org/web/20150226/https://sites.google.com/site/amitsciscozone/home/important-tips/ipv6/ipv6-stateless-autoconfiguration)
 * [IPv6 Privacy Extensions](https://wiki.ubuntuusers.de/IPv6/Privacy_Extensions/)
-* [OpenNMS Advanced Provisioning Example](http://docs.opennms.org/opennms/branches/develop/guide-admin/guide-admin.html#_advanced_provisioning_example)
+* [OpenNMS Advanced Provisioning Example](https://web.archive.org/web/20160302/http://docs.opennms.org/opennms/branches/develop/guide-admin/guide-admin.html#_advanced_provisioning_example)

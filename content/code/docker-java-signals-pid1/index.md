@@ -292,7 +292,7 @@ Now we are back in business, the entry point bash got replaced by the Java proce
 ### I don't want to be PID 1
 
 In Linux PID 1 has some additional responsibilities.
-There are described very nicely in the article [Docker and the PID 1 zombie reaping problem](https://blog.phusion.nl/2015/01/20/docker-and-the-pid-1-zombie-reaping-problem/).
+There are described very nicely in the article [Docker and the PID 1 zombie reaping problem](https://blog.phusion.nl/docker-and-the-pid-1-zombie-reaping-problem/).
 So there are cases you don't want to be PID 1 cause you don't know how to deal with this problems.
 
 In Docker you can run a tiny init process which deals with this things for you.

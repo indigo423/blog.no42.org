@@ -81,5 +81,5 @@ For more details hardening SSH the following articles I've found useful:
 
 * https://linux-audit.com/audit-and-harden-your-ssh-configuration/
 * https://blog.weltraumschaf.de/blog/Hardening-Your-SSHd-with-Ansible/
-* https://blog.samuel.domains/blog/security/hardening-openssh-all-in-one-place
+* https://web.archive.org/web/20210613/https://blog.samuel.domains/blog/security/hardening-openssh-all-in-one-place
 * https://node-security.com/posts/ssh-server-hardening/

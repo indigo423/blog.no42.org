@@ -59,7 +59,7 @@ When talking about intelligence, everybody is thinking about Artificial Intellig
 Diagnose from bottom up, low complexity to higher complexity, which means also cheap to expensive in the sense of needed hardware and network resources.
 We want to monitor high level services, a monitoring tool can help diagnosing a problem by himself and can provide a lot of useful information, for example:
 
-We test a 200 OK code on https://mycloudy.webapp.acme.com for 200 OK with a timeout of 2 seconds.
+We test a 200 OK code on `https://mycloudy.webapp.acme.com` for 200 OK with a timeout of 2 seconds.
 
 Instead of just giving a "Service Down", the monitoring tool can diagnose itself with a few cheap and simple tests.
 Diagnose the problem from the perspective of the monitoring system to give a NOC guy an overview what went wrong and safe him time.

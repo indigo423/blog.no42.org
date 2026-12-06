@@ -7,7 +7,7 @@ author: "Ronny Trommer"
 noSummary: false
 ---
 
-Auf der diesjährigen [Netways OSMC](https://web.archive.org/web/20091226134837/http://www.netways.de/osmc/y2009/programm/) wurde ein guter Vortrag von [Dr. Michael Schwartzkopff](https://web.archive.org/web/20091226134837/http://www.amazon.de/Clusterbau-Hochverf%C3%BCgbarkeit-pacemaker-OpenAIS-heartbeat/dp/3897219190/ref=sr_1_1?ie=UTF8&s=books&qid=1259408003&sr=1-1) über [Net-SNMP](https://web.archive.org/web/20091226134837/http://www.net-snmp.org/) gehalten.
+Auf der diesjährigen [Netways OSMC](https://web.archive.org/web/20091226134837/http://www.netways.de/osmc/y2009/programm/) wurde ein guter Vortrag von Dr. Michael Schwartzkopff über [Net-SNMP](https://web.archive.org/web/20091226134837/http://www.net-snmp.org/) gehalten.
 Bei den anschliessenden Fragen stellte ich dann jedoch ziemlich schnell fest, dass einige Teilnehmer [check_by_ssh](https://web.archive.org/web/20091226134837/http://www.nagios-wiki.de/nagios/plugins/check_by_ssh) oder eigene Plugins mit [NRPE](https://web.archive.org/web/20091226134837/http://www.nagios-wiki.de/nagios/howtos/nrpe), [NSClient](https://web.archive.org/web/20091226134837/http://nsclient.org/nscp/) gegenüber [SNMP](https://web.archive.org/web/20091226134837/http://en.wikipedia.org/wiki/Snmp) vorziehen.
 Da ich dem SNMP Protokoll eher freundlich gesinnt bin, kam es nach dem Vortrag zu wirklich konstruktiven Off-Topic Gesprächen.
 Eines der am häufigst genannten schwächen, neben schlechten SNMP-Agenten, ist die Verwendung von [UDP](https://web.archive.org/web/20091226134837/http://en.wikipedia.org/wiki/User_Datagram_Protocol).
