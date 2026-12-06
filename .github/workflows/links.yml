@@ -1,0 +1,30 @@
+# Copyright 2026 Ronny Trommer <ronny@no42.org>
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+name: links
+
+# Checks the links that leave the blog. Other people's servers decide the
+# result, so this runs on a schedule and never gates a pull request.
+# A failed run is the report.
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  external:
+    runs-on: ubuntu-24.04
+    # A normal run takes about a minute.
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - run: make build
+      - run: make run
+      - run: make test-links-external
+      - if: always()
+        run: make stop

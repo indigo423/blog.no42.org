@@ -1,6 +1,10 @@
 # Copyright 2026 Ronny Trommer <ronny@no42.org>
 # SPDX-License-Identifier: CC-BY-NC-SA-4.0
 version: 2
+multi-ecosystem-groups:
+  playwright:
+    schedule:
+      interval: weekly
 updates:
   - package-ecosystem: github-actions
     directory: /
@@ -10,3 +14,17 @@ updates:
     directory: /
     schedule:
       interval: weekly
+  - package-ecosystem: docker
+    directory: /tests/links
+    schedule:
+      interval: weekly
+  # The Playwright image and @playwright/test must carry the same version.
+  # The group puts both updates into one pull request.
+  - package-ecosystem: docker
+    directory: /tests/browser
+    patterns: ["*"]
+    multi-ecosystem-group: playwright
+  - package-ecosystem: npm
+    directory: /tests/browser
+    patterns: ["*"]
+    multi-ecosystem-group: playwright

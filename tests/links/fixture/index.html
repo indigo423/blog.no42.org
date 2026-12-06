@@ -1,0 +1,9 @@
+<!doctype html>
+<!-- Fixture for tests/links/self-test.sh: three broken links, two valid ones. -->
+<html><body><h1 id="top">fixture</h1>
+<a href="https://blog.no42.org/missing/">broken: production URL of a page that does not exist</a>
+<a href="/also-missing.pdf">broken: root-relative file</a>
+<a href="#no-such-anchor">broken: anchor</a>
+<a href="https://blog.no42.org/ok/">valid: production URL of a directory</a>
+<a href="/ok/#here">valid: anchor on another page</a>
+</body></html>

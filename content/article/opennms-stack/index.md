@@ -7,7 +7,7 @@ author: "Ronny Trommer"
 noSummary: false
 ---
 
-We have gathered a few ready-to-run Docker stacks in our public [stack-play](www.github.com/opennms-forge/stack-play) GitHub repository. 
+We have gathered a few ready-to-run Docker stacks in our public [stack-play](https://github.com/opennms-forge/stack-play) GitHub repository. 
 But sometimes you need Kafka, Zookeeper and OpenNMS quickly on a baremetal deployment without Docker.
 Here a few quick notes how to get the bare minimum up and running.
 

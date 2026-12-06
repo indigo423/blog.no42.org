@@ -55,7 +55,7 @@ if $programname == 'snmpd' and $msg contains 'statfs' then {
 
 On 172.42.42.42, my Graylog2 instance is running and is listening on 514/udp.
 After restarting _rsyslog_ the logs will be forwarded.
-The first if-statement ensures I don't log a lot of garbage coming from `snmpd` which described more in detail in this [blog post](https://blog.no42.org/blog/cleaner-logs-docker-snmp).
+The first if-statement ensures I don't log a lot of garbage coming from `snmpd` which described more in detail in this [blog post](https://blog.no42.org/code/snmp-clean-log/).
 
 ## Configure OpenNMS to forward logs to Graylog2
 
