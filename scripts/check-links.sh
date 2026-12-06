@@ -14,7 +14,9 @@ cd "$(dirname "$0")/.."
 
 # The built pages link to the production origin. The internal run maps
 # it onto the local files, so it tests this build and not the live site.
-mode=(--offline --remap '^https://blog\.no42\.org/ file:///site/')
+mode=(--offline --include-fragments=anchor-only --remap '^https://blog\.no42\.org/ file:///site/')
+# The external run checks no anchors. For those lychee would download and
+# parse every third-party page.
 if [[ ${1:-} == --external ]]; then
   mode=(--scheme http --scheme https --exclude '^https://blog\.no42\.org/')
   shift
@@ -32,5 +34,13 @@ if [[ -z $site ]]; then
 fi
 
 docker build -q -t blog-test-links:local tests/links >/dev/null
-docker run --rm -v "$(cd "$site" && pwd)":/site:ro blog-test-links:local \
-  --config /lychee.toml --root-dir /site "${mode[@]}" '/site/**/*.html'
+# lychee backs off for a minute at a time when a host rate limits it, and
+# has no upper bound for that. The limit turns a stalled run into a failure.
+status=0
+docker run --rm -v "$(cd "$site" && pwd)":/site:ro --entrypoint timeout blog-test-links:local \
+  300 lychee --config /lychee.toml --root-dir /site "${mode[@]}" '/site/**/*.html' || status=$?
+if ((status == 124)); then
+  echo "lychee did not finish within 5 minutes. A host is probably rate limiting."
+  echo "Add it to the exclude list in tests/links/lychee.toml."
+fi
+exit $status

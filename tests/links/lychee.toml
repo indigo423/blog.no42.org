@@ -4,7 +4,6 @@
 # Settings for both link checks. scripts/check-links.sh adds the flags
 # that differ between the internal and the external run.
 
-include_fragments = "anchor-only"
 index_files = ["index.html"]
 no_progress = true
 max_retries = 3
@@ -12,4 +11,9 @@ timeout = 20
 
 # Sites that are alive but refuse automated requests. Dead links do not
 # belong here. Fix or remove those in the content.
-exclude = []
+exclude = [
+  # 999 for every automated request
+  "^https://www\\.linkedin\\.com/",
+  # 429 after a few requests, which stalls lychee in its backoff
+  "^https://cloudsmith\\.io/",
+]
