@@ -12,7 +12,6 @@ openspec/
 .claude/
 .superpowers/
 
-
 # Browser tests
 tests/browser/node_modules/
 tests/browser/test-results/

@@ -3,9 +3,6 @@
 import { test, expect, type APIRequestContext } from '@playwright/test';
 import { watchPage, LOCAL } from './watch-page';
 
-// The pages are split over this many tests so they run in parallel.
-const SHARDS = 4;
-
 const locs = (xml: string) => [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => m[1]);
 const local = (url: string) => LOCAL + new URL(url).pathname.slice(1);
 
@@ -19,19 +16,23 @@ async function sitemapPages(request: APIRequestContext): Promise<string[]> {
   return pages.sort();
 }
 
-for (let shard = 0; shard < SHARDS; shard++) {
-  test(`pages ${shard + 1}/${SHARDS}`, async ({ context, request }) => {
-    test.setTimeout(5 * 60_000);
-    const pages = await sitemapPages(request);
-    // An empty sitemap must fail the run. The site has 288 pages in December 2026.
-    expect(pages.length).toBeGreaterThan(200);
+test('every page of the sitemap loads without failures', async ({ context, request }) => {
+  test.setTimeout(5 * 60_000);
+  const pages = await sitemapPages(request);
+  // An empty sitemap must fail the run. The site has 288 pages in December 2026.
+  expect(pages.length).toBeGreaterThan(200);
 
-    for (const url of pages.filter((_, i) => i % SHARDS === shard)) {
-      const page = await context.newPage();
-      const failures = await watchPage(page);
-      await page.goto(url, { waitUntil: 'load' });
-      expect.soft(failures(), url).toEqual([]);
-      await page.close();
-    }
-  });
-}
+  for (const url of pages) {
+    const page = await context.newPage();
+    const failures = await watchPage(page);
+    // "load" is enough: the site's scripts have run by then, and images
+    // that load later are covered by make test-links.
+    const crashed = await page.goto(url, { waitUntil: 'load' }).then(
+      () => [],
+      (error) => [`navigation failed: ${error.message}`],
+    );
+    // Soft, so one run lists every broken page.
+    expect.soft([...failures(), ...crashed], url).toEqual([]);
+    await page.close();
+  }
+});
