@@ -144,6 +144,7 @@ Individual contributor and technical advisor for the open source network monitor
 {{< event cat="volunteering" year="2009" range="to 2018" title="OpenNMS User Conference Europe" >}}Event coordinator and speaker at the annual OUCE{{< /event >}}
 {{< event cat="work" year="2007" range="to 2010" title="NETHINKS GmbH" url="https://nethinks.com" >}}Building network monitoring solutions and services with OpenNMS and other open source monitoring tools{{< /event >}}
 {{< event cat="education" year="2001" range="to 2006" title="Diplom-Inform. (HS)" >}}University of Applied Sciences in Fulda, Telecommunication / Network Engineering. Dissertation about outsourcing of network monitoring functions.{{< /event >}}
+{{< event cat="work" year="2001" range="January to October" title="Military service" >}}Bundeswehr, administrative department of a rocket artillery battalion in Walldürn{{< /event >}}
 {{< event cat="education" year="2000" range="to 2001" title="IT system engineer" >}}Industry certifications around network security and network design{{< /event >}}
 {{< event cat="volunteering" year="2000" title="Co-founder, MCL2k" >}}Organizing LAN parties up to 828 people{{< /event >}}
 {{< event cat="work" year="1998" range="to 2004" title="Drimalski & Partner GmbH" url="https://www.drimalski.de" >}}Designing and implementing IT network infrastructure, network security, and Microsoft Active Directory environments{{< /event >}}
