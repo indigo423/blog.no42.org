@@ -19,5 +19,7 @@ jobs:
       - run: make build
       - run: make run
       - run: make smoke
+      - run: make test-links
+      - run: make test-browser
       - if: always()
         run: make stop

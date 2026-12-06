@@ -10,3 +10,17 @@ updates:
     directory: /
     schedule:
       interval: weekly
+  - package-ecosystem: docker
+    directory: /tests/links
+    schedule:
+      interval: weekly
+  # The Playwright image and @playwright/test must carry the same version.
+  # Merge the docker and the npm update for tests/browser together.
+  - package-ecosystem: docker
+    directory: /tests/browser
+    schedule:
+      interval: weekly
+  - package-ecosystem: npm
+    directory: /tests/browser
+    schedule:
+      interval: weekly
