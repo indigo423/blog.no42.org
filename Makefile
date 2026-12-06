@@ -6,7 +6,7 @@ PORT           ?= 8080
 REGISTRY_IMAGE ?= ghcr.io/indigo423/blog.no42.org
 SHA            ?= $(shell git rev-parse --short=7 HEAD)
 
-.PHONY: build serve run stop smoke publish
+.PHONY: build serve run stop smoke test-links test-links-external test-browser publish
 
 build:
 	docker build --pull -t $(IMAGE) .
@@ -24,6 +24,13 @@ stop:
 
 smoke:
 	scripts/smoke.sh http://localhost:$(PORT)
+
+# Both link checks need the container from "make run".
+test-links:
+	scripts/check-links.sh
+
+test-links-external:
+	scripts/check-links.sh --external
 
 publish:
 	docker buildx build --push --platform linux/amd64 \
