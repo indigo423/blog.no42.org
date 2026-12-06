@@ -107,8 +107,8 @@ Individual contributor and advisor for strategic partners and stakeholders using
 {{< event cat="talk" year="2018" title="Docker - Hello Ground!" >}}OpenNMS User Conference Europe 2018, Munich. [Slides](https://speakerdeck.com/indigo/docker-hello-ground){{< /event >}}
 {{< event cat="talk" year="2017" title="Another year with OpenNMS" >}}OSMC 2017, Nuremberg. [Slides](https://speakerdeck.com/indigo/osmc-2017-another-year-with-opennms){{< /event >}}
 {{< event cat="work" year="2015" range="to 2022" title="The OpenNMS Group" url="https://www.opennms.com" >}}Full-time contributor, advocating for open source network monitoring solutions{{< /event >}}
-{{< event cat="publication" year="2015" title="AEQUO: Enhancing the Energy Efficiency in Private Clouds Using Compute and Network Power Management Functions" tag="Paper" >}}[ResearchGate](https://www.researchgate.net/publication/280248032_AEQUO_Enhancing_the_Energy_Efficiency_in_Private_Clouds_Using_Compute_and_Network_Power_Management_Functions){{< /event >}}
-{{< event cat="publication" year="2015" title="Energieverbrauch von Live-Migrationen in OpenStack-basierten Private-Cloud-Umgebungen" tag="Paper" >}}[ResearchGate](https://www.researchgate.net/publication/331802641_Energieverbrauch_von_Live-Migrationen_in_OpenStack-basierten_Private-Cloud-Umgebungen){{< /event >}}
+{{< event cat="publication" year="2015" title="AEQUO: Enhancing the Energy Efficiency in Private Clouds Using Compute and Network Power Management Functions" tag="Paper" >}}[International Journal on Advances in Internet Technology, vol. 8](https://www.iariajournals.org/internet_technology/inttech_v8_n12_2015_paged.pdf){{< /event >}}
+{{< event cat="publication" year="2015" title="Energieverbrauch von Live-Migrationen in OpenStack-basierten Private-Cloud-Umgebungen" tag="Paper" >}}[8. DFN-Forum Kommunikationstechnologien, Lübeck](https://www.researchgate.net/publication/331802641_Energieverbrauch_von_Live-Migrationen_in_OpenStack-basierten_Private-Cloud-Umgebungen){{< /event >}}
 {{< event cat="talk" year="2015" title="OpenNMS meets Grafana" >}}OpenNMS User Conference Europe 2015, Fulda. [Slides](https://speakerdeck.com/indigo/opennms-meets-grafana){{< /event >}}
 {{< event cat="talk" year="2015" title="We don't need no documentation" >}}OpenNMS User Conference Europe 2015, Fulda. [Slides](https://speakerdeck.com/indigo/we-dont-need-no-documentation){{< /event >}}
 {{< event cat="talk" year="2015" title="Introduction to OpenNMS" >}}2nd SIG-NOC meeting and DDoS Mitigation Workshop, Vienna. [Slides](https://speakerdeck.com/indigo/introduction-to-opennms){{< /event >}}
@@ -156,7 +156,7 @@ Individual contributor and advisor for strategic partners and stakeholders using
 {{< card title="Research assistant" meta="2011 to 2015" tags="Energy efficiency, Private clouds, OpenStack, VMware monitoring" >}}
 Computer Science department at University of Applied Sciences Fulda.
 
-* [AEQUO: Enhancing the Energy Efficiency in Private Clouds Using Compute and Network Power Management Functions](https://www.researchgate.net/publication/280248032_AEQUO_Enhancing_the_Energy_Efficiency_in_Private_Clouds_Using_Compute_and_Network_Power_Management_Functions)
+* [AEQUO: Enhancing the Energy Efficiency in Private Clouds Using Compute and Network Power Management Functions](https://www.iariajournals.org/internet_technology/inttech_v8_n12_2015_paged.pdf)
 * [Energieverbrauch von Live-Migrationen in OpenStack-basierten Private-Cloud-Umgebungen](https://www.researchgate.net/publication/331802641_Energieverbrauch_von_Live-Migrationen_in_OpenStack-basierten_Private-Cloud-Umgebungen)
 * [Monitoring VMware-based Virtual Infrastructures with OpenNMS](https://www.researchgate.net/publication/256481955_Monitoring_VMware-based_Virtual_Infrastructures_with_OpenNMS)
 {{< /card >}}
