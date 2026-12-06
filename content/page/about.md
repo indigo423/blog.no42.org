@@ -79,7 +79,7 @@ The rooms have grown over the years, from a lone Amiga, to two cabled computers,
 {{< career-role name="Hochschule Fulda" from="2011" to="2015" >}}Research assistant in the Computer Science Department{{< /career-role >}}
 {{< career-role name="The OpenNMS Group" from="2015" to="2022" >}}Full-time contributor, advocating for open source network monitoring{{< /career-role >}}
 {{< career-role name="OpenNMS, product management" from="2022" to="2023" >}}Subject-matter expert for network monitoring and performance management{{< /career-role >}}
-{{< career-role name="Individual contributor and advisor" from="2023" to="today" >}}Supporting strategic partners and stakeholders{{< /career-role >}}
+{{< career-role name="Individual contributor and strategic technical advisor" from="2023" to="today" >}}Supporting strategic partners and stakeholders{{< /career-role >}}
 {{< /career-lane >}}
 {{< career-lane name="Freelancer" color="#9b36b8" >}}
 {{< career-role name="OpenNMS advocate" from="2010" to="2015" >}}Freelance work around the open source network monitoring platform OpenNMS{{< /career-role >}}
@@ -89,14 +89,14 @@ The rooms have grown over the years, from a lone Amiga, to two cabled computers,
 ### Timeline
 
 {{< timeline legend="true" >}}
-{{< event cat="work" year="Today" range="since 2023" title="Individual contributor and advisor" current="true" aside="What I'm doing today" >}}
-Individual contributor and advisor for strategic partners and stakeholders using and building the open source network monitoring platform OpenNMS Horizon/Meridian
+{{< event cat="work" year="Today" range="since 2023" title="Individual contributor and strategic technical advisor" current="true" aside="Key areas of contribution" >}}
+Individual contributor and technical advisor for the open source network monitoring platform OpenNMS Horizon/Meridian. I shape the product, contribute to its engineering, and work with strategic partners and the community.
 ---
-* **Product strategy:** shaping the OpenNMS roadmap from the requirements of key customers
-* **Engineering:** contributing to and evolving the OpenNMS platform
-* **Developer tooling:** building tools that help engineers solve monitoring problems
-* **Partner management:** managing the business relationship with Keybird IT GmbH, the partner company that employs our team in Germany
-* **Community:** moderating the [OpenNMS Discourse](https://opennms.discourse.group) community
+* **Product strategy:** turning customer and partner requirements into roadmap priorities and product opportunities
+* **Platform engineering:** hands-on work on the development and architecture of the OpenNMS platform
+* **Developer experience:** designing and building tools that help engineers solve hard network monitoring problems
+* **Strategic partnerships:** technical guidance for key partners and stakeholders, and keeping the work with them aligned
+* **Open source community:** engagement, knowledge sharing and moderation in the [OpenNMS Discourse](https://opennms.discourse.group) community
 {{< /event >}}
 {{< event cat="talk" year="2024" title="Netflow mit OpenNMS" >}}openITCOCKPIT Monitoring Summit 2024, Fulda. [Slides](https://speakerdeck.com/indigo/netflow-mit-opennms){{< /event >}}
 {{< event cat="publication" year="2023" range="September" title="OpenNMS Horizon and Flows" tag="Article" >}}[ADMIN-Magazine Issue 77](https://www.admin-magazine.com/Archive/2023/77){{< /event >}}
