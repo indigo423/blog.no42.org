@@ -104,7 +104,7 @@ I've stored the certificates in volume, that way I can reuse them and don't have
 It was very helpful having two certificate resolvers, one I've called `le-staging` and the other one `le`.
 I can use the `le-staging` resolver for troubleshooting and first trials, without worrying to hit the Let's Encrypt rate limits.
 
-The default TLS options are here to get a better [SSL Labs](https://www.ssllabs.com/9) rating.
+The default TLS options are here to get a better [SSL Labs](https://www.ssllabs.com/ssltest/) rating.
 
 The Traefik deployment is done using a Helm chart and customize it with a `values.yaml` file:
 

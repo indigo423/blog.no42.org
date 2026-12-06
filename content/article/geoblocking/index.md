@@ -31,7 +31,7 @@ ExitNodes {ca}
 Don't forget to [donate the Tor project](https://donate.torproject.org/) and use it thoughtfully.
 Some people truly rely on the limited resources and bandwidth of the project.
 
-Here is a copy of the country codes with all the kudos to [b3rn3d](https://b3rn3d.herokuapp.com/blog/2014/03/05/tor-country-codes/) which you should read for even more complex details.
+Here is a copy of the country codes with all the kudos to [b3rn3d](https://web.archive.org/web/20211101/https://b3rn3d.herokuapp.com/blog/2014/03/05/tor-country-codes/) which you should read for even more complex details.
 
 ```plain
 Country                               Abbrev

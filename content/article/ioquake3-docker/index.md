@@ -116,7 +116,7 @@ You can run the service in background with `docker-compose up -d`.
 
 ## Build and run your own master server
 
-If you want to provide your own master server which allows people to find games you need [dpmaster](https://hg.icculus.org/molivier/dpmaster/).
+If you want to provide your own master server which allows people to find games you need [dpmaster](https://web.archive.org/web/20220116/https://hg.icculus.org/molivier/dpmaster/).
 I've forked it to GitHub and here are the instructions to build a OCI for it from source same procedure:
 
 ```Dockerfile

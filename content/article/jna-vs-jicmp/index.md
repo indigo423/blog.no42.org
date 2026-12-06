@@ -20,7 +20,7 @@ Jni6Pinger measuring latency against the same local IPv6 address
 
 The image gives you a similar time frame testing the ICMP response times using the JNA implementation compared with the measured response times from the JNI implementation.
 
-**💁‍♀️** In production environments, it would be fair to say to use the JNI 6 pinger to get a) faster release of Pollerd threads with large ICMP service test workloads and b) more accuracy for latency measurements. This will also be valid if [StrafePing](https://docs.opennms.com/horizon/33/reference/service-assurance/monitors/StrafePingMonitor.html) for monitoring [Jitter](https://en.wikipedia.org/wiki/Jitter) is used.
+**💁‍♀️** In production environments, it would be fair to say to use the JNI 6 pinger to get a) faster release of Pollerd threads with large ICMP service test workloads and b) more accuracy for latency measurements. This will also be valid if [StrafePing](https://docs.opennms.com/horizon/latest/reference/service-assurance/monitors/StrafePingMonitor.html) for monitoring [Jitter](https://en.wikipedia.org/wiki/Jitter) is used.
 
 In this session we want to go through the process compiling and building the JICMP and JICMP6 libraries from source code on Rocky Linux 9.
 

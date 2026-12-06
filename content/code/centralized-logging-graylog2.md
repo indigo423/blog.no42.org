@@ -8,7 +8,7 @@ author: "Ronny Trommer"
 How many times do you connect with SSH to your remote server and `cat`, `grep`, `tail` and `awk` through your logs?
 It probably works for 3 servers and running a handful services, but if you have more, you should definitely spend some time to centralize your logs.
 
-I personally prefer [Graylog2](https://www.graylog.org) which can deal very well with different log formats like [GELF](http://docs.graylog.org/en/2.3/pages/gelf.html), [Syslog RFC's](https://de.wikipedia.org/wiki/Syslog).
+I personally prefer [Graylog2](https://www.graylog.org) which can deal very well with different log formats like [GELF](https://go2docs.graylog.org/current/getting_in_log_data/gelf.html), [Syslog RFC's](https://de.wikipedia.org/wiki/Syslog).
 Just start some listener with the format and forward them to your _Graylog2_ instance.
 
 A few servers are [NAT'ed](https://en.wikipedia.org/wiki/Network_address_translation) behind [VDSLs](https://en.wikipedia.org/wiki/VDSL) with dynamic IP's and some physical and virtual servers hosted somewhere else with static public IP's which have all running _Linux_.
@@ -59,7 +59,7 @@ The first if-statement ensures I don't log a lot of garbage coming from `snmpd` 
 
 ## Configure OpenNMS to forward logs to Graylog2
 
-Add Modify the `${OPENNMS_HOME/etc/log4j2.xml` and add a GELF UDP log appender which is described in our [OpenNMS Wiki](https://wiki.opennms.org/wiki/Sending_OpenNMS_Logs_to_Graylog).
+Add Modify the `${OPENNMS_HOME/etc/log4j2.xml` and add a GELF UDP log appender which is described in our OpenNMS Wiki.
 
 All the daemons will no also forward their logs to Graylog2 via UDP and are searchable for services node labels, node ids and daemons.
 Different OpenNMS instances running various versions are identified by an application_name` tag.

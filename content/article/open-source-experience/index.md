@@ -16,12 +16,12 @@ We have migrated from [Docbook XML](http://www.docbook.org/) format to [AsciiDoc
 I’ve found a plugin for IDEA which renders AsciiDoc and gave it a try to have a better workflow working on documentation and navigating through source code in just one program.
 
 Unfortunately I run in an error message.
-The project is hosted on [GitHub](https://github.com/asciidoctor/idea-asciidoc) and I’ve opened an [issue](https://github.com/asciidoctor/idea-asciidoc/issues/16) with the version and the behavior.
+The project is hosted on [GitHub](https://github.com/asciidoctor/idea-asciidoc) and I’ve opened an [issue](https://github.com/asciidoctor/asciidoctor-intellij-plugin/issues/16) with the version and the behavior.
 They responded my question just a few hours later.
 
 They where really helpful and asked how it was installed to avoid basic mistakes.
 The issue still existed and they asked me if its possible to provide the .adoc files to reproduce the error.
-This was quite easy, the documentation I work with is also public on [GitHub](https://github.com/OpenNMS/opennms/tree/develop/opennms-doc/guide-admin/src/asciidoc), so I just sent them a link to the files.
+This was quite easy, the documentation I work with is also public on [GitHub](https://github.com/OpenNMS/opennms/tree/develop/docs), so I just sent them a link to the files.
 The guys figured out, the problem occurred whenever I use the source code formatting from AsciiDoc, so it was easy to create a small test file to reproduce the issue.
 Beside the fact finding the reason of the problem, they created also a new release of the plugin and sent me a link in the public comments and asked if I can verify the solution.
 I’ve installed the new plugin and ran unfortunately in a different error, I’ve provided a screenshot and the detailed error message.

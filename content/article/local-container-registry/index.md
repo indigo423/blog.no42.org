@@ -81,7 +81,7 @@ environment:
   - REGISTRY_HTTP_TLS_KEY=/certs/cri.no42.org/privkey1.pem
 ```
 
-Make sure the name resolution for the internal registry host is working. In my case `cri.no42.org` resolves to an internal address. When the registry is running you can verify the certificate with your browser connecting to https://cri.no42.org. It is an empty page but you should connect to it with HTTPS without any complains.
+Make sure the name resolution for the internal registry host is working. In my case `cri.no42.org` resolves to an internal address. When the registry is running you can verify the certificate with your browser connecting to `https://cri.no42.org`. It is an empty page but you should connect to it with HTTPS without any complains.
 
 I can now use the registry with tagging the images accordingly, like here in this quick example:
 

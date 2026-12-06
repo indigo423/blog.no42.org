@@ -102,7 +102,7 @@ It will checkout the source code, build and assemble for a given branch.
 
 So now you have built and assembled everything you want to start it.
 You can use the `opennms/build-env:latest` image also to start a built OpenNMS Horizon.
-It has the same `docker-entrypoint.sh` as the [Docker image](https://hub.docker.com/r/opennms/horizon-core-web/) you can use with the pre-installed one.
+It has the same `docker-entrypoint.sh` as the [Docker image](https://hub.docker.com/r/opennms/horizon) you can use with the pre-installed one.
 The `build-env` image gives freedom to run things, you have to call it explicitly in the `command` section in your `docker-compose.yml` file.
 
 ```yaml

@@ -6,7 +6,7 @@ author: "Ronny Trommer"
 ---
 
 During work building [Docker](https://www.docker.com) executables, I ran in an interesting corner case.
-Fortunately the [Docker IRC channel](https://docs.docker.com/opensource/get-help/) helped me to investigate with special credits to Ravensoul.
+Fortunately the [Docker IRC channel](https://web.archive.org/web/20160305/https://docs.docker.com/opensource/get-help/) helped me to investigate with special credits to Ravensoul.
 
 When you build a container as an [executable](https://docs.docker.com/engine/reference/builder/#/understand-how-cmd-and-entrypoint-interact) you can use the ENTRYPOINT for your binary to execute and CMD as a default overwritable argument.
 In most cases the CMD is the `--help` argument to provide a useful default behavior in case you just run the container without anything specified.
