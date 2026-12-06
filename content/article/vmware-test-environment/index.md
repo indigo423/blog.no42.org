@@ -136,7 +136,7 @@ Accept the self-signed certificate
 
 The lockdown mode enforces settings to be made with the vCenter. For testing purposes it might be helpful to leave it disabled for now. This way you can also login to the ESXi host web ui and do things there as well.
 
-![](29-esx-lockdown.webp)
+![](29-esxi-lockdown.webp)
 
 You can now deploy an OVF/OVA file in the data center
 
