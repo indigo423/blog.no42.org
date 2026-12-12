@@ -48,6 +48,7 @@ The rooms have grown over the years, from a lone Amiga, to two cabled computers,
 {{< /project-group >}}
 
 {{< project-group name="Just for fun" color="rainbow" >}}
+{{< project name="noslides" url="https://github.com/no42-org/noslides" tech="Terminal" >}}Present live terminal demos with a runbook and talk track, no slides{{< /project >}}
 {{< project name="CoolModFiles" url="https://mods.amiga.fans" tech="Amiga" >}}Web player for MOD music files{{< /project >}}
 {{< project name="lcars-47" url="https://lcars-47.no42.org/" tech="Star Trek" >}}Accessible LCARS web component library and design token system{{< /project >}}
 {{< project name="amiga-disk-vault" url="https://github.com/no42-org/amiga-disk-vault" tech="Amiga" >}}Self-hosted manager for Amiga ADF disk images{{< /project >}}
